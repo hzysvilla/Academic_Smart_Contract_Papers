@@ -43,20 +43,30 @@
 -----
 
 ## S&P 
-([25](#sp2025),[24](#sp2024),[23](#sp2023),[22](#sp2022),[21](#sp2021),[20](#sp2020),[16](#sp2016),[15](#sp2015))
+([26](#sp2026),[25](#sp2025),[24](#sp2024),[23](#sp2023),[22](#sp2022),[21](#sp2021),[20](#sp2020),[16](#sp2016),[15](#sp2015))
 
 ### sp2026
 
-* [security] [A Liveness Attack to Ethereum PoS with No Additional Cost]().
+* [security] [zkFuzz: Foundation and Framework for Effective Fuzzing of Zero-Knowledge Circuits](https://arxiv.org/pdf/2504.11961).
+* [security] [Fast Deterministically Safe Proof-of-Work Consensus](https://arxiv.org/pdf/2512.19968).
+* [security] [Jigsaw: Doubly Private Smart Contracts](https://eprint.iacr.org/2025/1147).
+* [security] [Prrr: Personal Random Rewards for Blockchain Reporting](https://arxiv.org/pdf/2511.12626).
+* [security] [Weighted Batched Threshold Encryption With Applications to Mempool Privacy](https://doi.org/10.1109/sp63933.2026.00175).
+* [security] [MAD-DAG: Protecting Blockchain Consensus from MEV](https://arxiv.org/pdf/2511.21552).
+* [security] [A Liveness Attack to Ethereum PoS with No Additional Cost](https://doi.org/10.1109/sp63933.2026.00235).
 
 ### sp2025
 
+* [security] [Cauchyproofs: Batch-Updatable Vector Commitment with Easy Aggregation and Application to Stateless Blockchains](https://eprint.iacr.org/2025/038).
+* [security] [Vitārit: Paying for Threshold Services on Bitcoin and Friends](https://eprint.iacr.org/2025/174).
+* [security] [MicroNova: Folding-Based Arguments with Efficient (On-Chain) Verification](https://doi.org/10.1109/sp61157.2025.00168).
+* [security] [Warning! The Timeout T Cannot Protect You From Losing Coins: PipeSwap: Forcing the Timely Release of a Secret for Atomic Cross-Chain Swaps](https://doi.org/10.1109/sp61157.2025.00245).
 * [security] [Permissionless Verifiable Information Dispersal (Data Availability for Bitcoin Rollups)](https://eprint.iacr.org/2024/1299.pdf).
 * [security] [Peer2PIR: Private Queries for IPFS](https://arxiv.org/pdf/2405.17307).
 * [security] [An Attack on TON’s ADNL Secure Channel Protocol](https://eprint.iacr.org/2025/818.pdf).
 * [security] [Decentralization of Ethereum's Builder Market](https://arxiv.org/pdf/2405.01329).
 * [security] [Liquefaction: Privately Liquefying Blockchain Assets](https://arxiv.org/pdf/2412.02634).
-* [security] [A Composability Analysis Framework for Web3 Wallet Recovery Mechanisms]().
+* [security] [A Composability Analysis Framework for Web3 Wallet Recovery Mechanisms](https://doi.org/10.1109/sp61157.2025.00158).
 * [security] [Asymmetric Mempool DoS Security: Formal Definitions and Provable Secure Designs](https://arxiv.org/pdf/2407.03543).
 * [security] [Zero-Knowledge Location Privacy via Accurate Floating-Point SNARKs](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a057/21B7R3HsGK4)
 * [security] [Volatile and Persistent Memory for zkSNARKs via Algebraic Interactive Proofs](https://www.computer.org/csdl/proceedings-article/sp/2025/223600a054/21B7R0YQXtK)
@@ -123,19 +133,43 @@
 ---
 
 ## CCS
-([24](#ccs2024),[23](#ccs2023),[22](#ccs2022),[21](#ccs2021),[20](#ccs2020),[19](#ccs2019),[18](#ccs2018),[17](#ccs2017),[16](#ccs2016))
+([26](#ccs2026),[25](#ccs2025),[24](#ccs2024),[23](#ccs2023),[22](#ccs2022),[21](#ccs2021),[20](#ccs2020),[19](#ccs2019),[18](#ccs2018),[17](#ccs2017),[16](#ccs2016))
+
+### ccs2026
+
+* [security] [Resilient Alerting Protocols for Blockchains](https://arxiv.org/pdf/2602.10892).
+* [security] [BABE: Verifying Proofs on Bitcoin Made 1000x Cheaper](https://doi.org/10.1145/3830454.3832596).
+* [security] [Poros: Secure and Highly Parallel Sharding Blockchain with Optimized Cross-Shard Transaction Processing](https://doi.org/10.1145/3830454.3832661).
+* [security] [MnemonicHack: Recovering the Master Seed from Bitcoin Hardware Wallets via Side-Channel Attacks](https://doi.org/10.1145/3830454.3832700).
+* [security] [Lether: Practical Post-Quantum Account-Based Private Blockchain Payments](https://doi.org/10.1145/3830454.3832716).
+* [security] [Mind the Gap: Detecting Description-Execution Mismatch Attacks in DAO Governance](https://arxiv.org/pdf/2609.13601).
+* [security] [Ark: Offchain Transaction Batching in Bitcoin](https://arxiv.org/pdf/2605.20952).
+* [security] [Are Unreachable Nodes Truly Safe? Fully Eclipsing Monero's P2P Network!](https://arxiv.org/pdf/2609.10260).
+* [security] [Thunderbolt: Fast Asynchronous Off-Chain Bitcoin Transfers](https://doi.org/10.1145/3830454.3846597).
+* [security] [The Deception Delta: Adversarial Evaluation of LLM-Based Smart Contract Bytecode Forensics](https://arxiv.org/pdf/2609.14098).
+* [security] [Areopagus: Asynchronous Sharding Blockchain Tolerating Corrupted Shards with Optimized Overhead](https://doi.org/10.1145/3830454.3846640).
+* [security] [BitVM3: Efficient Bitcoin Bridges via Garbled Circuits](https://doi.org/10.1145/3830454.3846664).
+* [security] [BEAST-MEV: Batched Threshold Encryption with Silent Setup for MEV prevention](https://doi.org/10.1145/3830454.3846729).
+* [security] [The MEV Trilemma](https://doi.org/10.1145/3830454.3846763).
+* [security] [Schnorr Signatures and MuSig2 are Jointly Secure, Even in Deterministic Wallets](https://eprint.iacr.org/2026/2128).
+* [security] [Adversarial Procurement in Blockchains](https://arxiv.org/pdf/2605.05559).
 
 ### ccs2025
 
-* [security] [Denial of Sequencing Attacks in Ethereum Layer 2 Rollups]().
-* [security] [Towards a Formal Foundation for Blockchain Rollups](https://arxiv.org/pdf/2406.16219).
-* [security] [KZH-Fold: Accountable Voting from Sublinear Accumulation]().
-* [security] [Forking the RANDAO: Manipulating Ethereum's Distributed Randomness Beacon]().
-* [security] [Bitcoin Under Volatile Block Rewards: How Mempool Statistics Can Influence Bitcoin Mining]().
-* [security] [On Frontrunning Risks in Batch-Order Fair Systems for Blockchains]().
-* [security] [Aegis: Tethering a Blockchain with Primary-Chain Stake]().
-* [security] [Accountable Liveness]().
-* [security] [Time Tells All: Deanonymization of Blockchain RPC Users with Zero Transaction Fee]().
+* [security] [Fuzzing Processing Pipelines for Zero-Knowledge Circuits](https://arxiv.org/pdf/2411.02077).
+* [security] [Silent Threshold Traitor Tracing & Enhancing Mempool Privacy](https://doi.org/10.1145/3719027.3765099).
+* [security] [Realizing Corrupted-Shard Tolerance: A Sharding Blockchain with Preserving Global Resilience](https://doi.org/10.1145/3719027.3765132).
+* [security] [A Secure Sequencer and Data Availability Committee for Rollups](https://arxiv.org/pdf/2509.06614).
+* [security] [Towards Explainable and Effective Anti-Money Laundering for Cryptocurrency](https://doi.org/10.1145/3719027.3765574).
+* [security] [Denial of Sequencing Attacks in Ethereum Layer 2 Rollups](https://doi.org/10.1145/3719027.3765100).
+* [security] [Towards a Formal Foundation for Blockchain ZK Rollups](https://arxiv.org/pdf/2406.16219).
+* [security] [KZH-Fold: Accountable Voting from Sublinear Accumulation](https://eprint.iacr.org/2025/144).
+* [security] [Forking the RANDAO: Manipulating Ethereum's Distributed Randomness Beacon](https://doi.org/10.1145/3719027.3744852).
+* [security] [Bitcoin Under Volatile Block Rewards: How Mempool Statistics Can Influence Bitcoin Mining](https://arxiv.org/pdf/2411.11702).
+* [security] [On Frontrunning Risks in Batch-Order Fair Systems for Blockchains](https://doi.org/10.1145/3719027.3744879).
+* [security] [Aegis: Tethering a Blockchain with Primary-Chain Stake](https://arxiv.org/pdf/2406.05904).
+* [security] [Accountable Liveness](https://arxiv.org/pdf/2504.12218).
+* [security] [Time Tells All: Deanonymization of Blockchain RPC Users with Zero Transaction Fee](https://arxiv.org/pdf/2508.21440).
 
 ### ccs2024
 
@@ -219,30 +253,50 @@
 ---
 
 ## USENIX Security
-([25](#sec2025),[24](#sec2024),[23](#sec2023),[22](#sec2022),[21](#sec2021),[20](#sec2020),[19](#sec2019),[18](#sec2018),[17](#sec2017))
+([26](#sec2026),[25](#sec2025),[24](#sec2024),[23](#sec2023),[22](#sec2022),[21](#sec2021),[20](#sec2020),[19](#sec2019),[18](#sec2018),[17](#sec2017))
 
 ### sec2026
 
-[security] [When HTTP 402 Meets the Blockchain: Risks on Emerging x402 Payments](https://www.usenix.org/system/files/usenixsecurity26-wang-qinying.pdf).
-[security] [Lost in Blockchain Address Misuse: Hidden Cross-Platform Risks and Their Security Impact](https://baolingfeng.github.io/papers/sec26cycle1-final911.pdf).
+* [security] [Exploiting PoH Time Semantics in Solana via Re-Anchoring and Forking](https://www.usenix.org/system/files/usenixsecurity26-feng.pdf).
+* [security] [Bridging Bitcoin to Second Layers via BitVM2](https://www.usenix.org/system/files/usenixsecurity26-woll.pdf).
+* [security] [Just One Bit Vector: Complement-Free Ring Confidential Transactions with Transparent Setup](https://www.usenix.org/system/files/usenixsecurity26-gao-hao.pdf).
+* [security] [The Perils of Flexibility: Uncovering Application-Layer Vulnerabilities in Cosmos SDK Customization Points](https://www.usenix.org/system/files/usenixsecurity26-ma.pdf).
+* [security] [Logos: Robust Sharding Blockchain With Fast Processing and Optimal Cross-Shard Overhead](https://www.usenix.org/system/files/usenixsecurity26-liu-yizhong.pdf).
+* [security] [MHOT: Height-Optimized Authenticated Data Structure for Blockchain State Commitment](https://www.usenix.org/system/files/usenixsecurity26-xie.pdf).
+* [security] [Perils of Parallelism: Transaction Fee Mechanisms under Execution Uncertainty](https://www.usenix.org/system/files/usenixsecurity26-wadhwa.pdf).
+* [security] [Liquidity Mining as an Attack Surface: Incentive-Induced Liquidity Attacks in Concentrated Liquidity Market Makers](https://www.usenix.org/system/files/usenixsecurity26-lu-sinong.pdf).
+* [security] [Arguzz: Testing zkVMs for Soundness and Completeness Bugs](https://www.usenix.org/system/files/usenixsecurity26-hochrainer.pdf).
+* [security] [Revealing the Dark Side of Smart Accounts: An Empirical Study of EIP-7702 Incurred Risks in Blockchain Ecosystem](https://www.usenix.org/system/files/usenixsecurity26-huang-mingyuan.pdf).
+* [security] [B-Privacy: Defining and Enforcing Privacy in Weighted Voting](https://www.usenix.org/system/files/usenixsecurity26-breckenridge.pdf).
+* [security] [A Midsummer Meme's Dream: Investigating Market Manipulations in the Meme Coin Ecosystem](https://www.usenix.org/system/files/usenixsecurity26-mongardini.pdf).
+* [security] [Designing Wallet-Based User Intervention for Approval Phishing Mitigation](https://www.usenix.org/system/files/usenixsecurity26-guan.pdf).
+* [security] [Garuda and Pari: Faster and Smaller SNARKs via Equifficient Polynomial Commitments](https://www.usenix.org/system/files/usenixsecurity26-dellepere.pdf).
+* [security] [Ira: Efficient Transaction Replay for Distributed Systems](https://www.usenix.org/system/files/usenixsecurity26-bhat.pdf).
+* [security] [When HTTP 402 Meets the Blockchain: Risks on Emerging x402 Payments](https://www.usenix.org/system/files/usenixsecurity26-wang-qinying.pdf).
+* [security] [Lost in Blockchain Address Misuse: Hidden Cross-Platform Risks and Their Security Impact](https://baolingfeng.github.io/papers/sec26cycle1-final911.pdf).
 
 ### sec2025
 
+* [security] [Approve Once, Regret Forever: On the Exploitation of Ethereum's Approve-TransferFrom Ecosystem](https://www.usenix.org/system/files/usenixsecurity25-ruaro.pdf).
+* [security] [BulletCT: Towards More Scalable Ring Confidential Transactions With Transparent Setup](https://www.usenix.org/system/files/usenixsecurity25-wang-nan.pdf).
+* [security] [Practical Mempool Privacy via One-time Setup Batched Threshold Encryption](https://www.usenix.org/system/files/usenixsecurity25-choudhuri.pdf).
+* [security] [On the Atomicity and Efficiency of Blockchain Payment Channels](https://www.usenix.org/system/files/usenixsecurity25-wu-di.pdf).
+* [security] [Parallelizing Universal Atomic Swaps for Multi-Chain Cryptocurrency Exchanges](https://www.usenix.org/system/files/usenixsecurity25-xiao-danlei.pdf).
+* [security] [Thunderdome: Timelock-Free Rationally-Secure Virtual Channels](https://www.usenix.org/system/files/usenixsecurity25-avarikioti.pdf).
 * [security] [Auspex: Unveiling Inconsistency Bugs of Transaction Fee Mechanism in Blockchain](https://www.usenix.org/system/files/usenixsecurity25-he-zheyuan.pdf).
 * [security] [Deanonymizing Ethereum Validators: The P2P Network Has a Privacy Issue](https://arxiv.org/pdf/2409.04366).
 * [security] [SoK: Understanding zk-SNARKs: The Gap Between Research and Practice](https://eprint.iacr.org/2025/172.pdf).
 * [security] [Surviving in Dark Forest: Towards Evading the Attacks from Front-Running Bots in Application Layer](https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-1302-ma-zuchao.pdf).
 * [security] [Available Attestation: Towards a Reorg-Resilient Solution for Ethereum Proof-of-Stake](https://eprint.iacr.org/2025/097.pdf).
-* [security] [Voting-Bloc Entropy: A New Metric for DAO Decentralization](https://arxiv.org/pdf/2311.03530).
+* [security] [Voting-Bloc Entropy: A New Metric for DAO Decentralization](https://www.usenix.org/system/files/usenixsecurity25-fabrega-entropy.pdf).
 * [security] [Following Devils' Footprint: Towards Real-time Detection of Price Manipulation Attacks](https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-750-zhang-bosi.pdf)
-* [security] [COLLISIONREPAIR: First-Aid and Automated Patching for Storage Collision Vulnerabilities in Smart Contracts]().
+* [security] [CollisionRepair: First-Aid and Automated Patching for Storage Collision Vulnerabilities in Smart Contracts](https://www.usenix.org/system/files/usenixsecurity25-pan-yu.pdf).
 * [pl] [Let's Move2EVM](https://zenodo.org/records/15591738/files/paper_extended.pdf?download=1).
 * [security] [BEAT-MEV: Epochless Approach to Batched Threshold Encryption for MEV Prevention](https://eprint.iacr.org/2024/1533.pdf).
-* [security] [Voting-Bloc Entropy: A New Metric for DAO Decentralization](https://www.usenix.org/system/files/conference/usenixsecurity25/sec25cycle1-prepub-1205-fabrega.pdf).
-* [security] [Automated Soundness and Completeness Vetting of Polygon]().
-* [security] [Ghost Clusters: Evaluating Attribution of Illicit Services through Cryptocurrency Tracing]().
-* [security] [Does Finality Gadget Finalize Your Block? A Case Study of Binance Consensus]().
-* [security] [Blockchain Address Poisoning]().
+* [security] [Automated Soundness and Completeness Vetting of Polygon zkEVM](https://www.usenix.org/system/files/usenixsecurity25-peng-xinghao.pdf).
+* [security] [Ghost Clusters: Evaluating Attribution of Illicit Services through Cryptocurrency Tracing](https://www.usenix.org/system/files/usenixsecurity25-lubbertsen.pdf).
+* [security] [Does Finality Gadget Finalize Your Block? A Case Study of Binance Consensus](https://www.usenix.org/system/files/usenixsecurity25-li-rujia.pdf).
+* [security] [Blockchain Address Poisoning](https://www.usenix.org/system/files/usenixsecurity25-tsuchiya.pdf).
 
 ### sec2024
 
@@ -317,32 +371,32 @@
 ---
 
 ## NDSS
-([25](#ndss2025),[24](#ndss2024),[23](#ndss2023),[21](#ndss2021),[20](#ndss2020),[19](#ndss2019),[18](#ndss2018))
+([26](#ndss2026),[25](#ndss2025),[24](#ndss2024),[23](#ndss2023),[21](#ndss2021),[20](#ndss2020),[19](#ndss2019),[18](#ndss2018))
 
 ### ndss2026
-* [security] [BunnyFinder: Finding Incentive Flaws for Ethereum Consensus]().
-* [security] [Distributed Broadcast Encryption for Confidential Interoperability across Private Blockchains]().
-* [security] [HOUSTON: Real-Time Anomaly Detection of Attacks against Ethereum DeFi Protocols]().
-* [security] [Light into Darkness: Demystifying Profit Strategies Throughout the MEV Bot Lifecycle]().
-* [security] [MEVisor: High-Throughput MEV Discovery in DEXs with GPU Parallelism]().
-* [security] [Pallas and Aegis: Rollback Resilience in TEE-Aided Blockchain Consensus]().
-* [security] [Validity Is Not Enough: Uncovering the Security Pitfall in Chainlink's Off-Chain Reporting Protocol]().
-* [security] [Phishing in Wonderland: Evaluating Learning-Based Ethereum Phishing Transaction Detection and Pitfalls]().
-* [security] [CtPhishCapture: Uncovering Credential-Theft-Based Phishing Scams Targeting Cryptocurrency Wallets]().
-* [security] [Scalable Off-chain Auction]().
+* [security] [Mobius: Enabling Byzantine-Resilient Single Secret Leader Election with Uniquely Verifiable State](https://www.ndss-symposium.org/wp-content/uploads/2026-f2407-paper.pdf).
+* [security] [BunnyFinder: Finding Incentive Flaws for Ethereum Consensus](https://www.ndss-symposium.org/wp-content/uploads/2026-s281-paper.pdf).
+* [security] [Distributed Broadcast Encryption for Confidential Interoperability across Private Blockchains](https://www.ndss-symposium.org/wp-content/uploads/2026-f1200-paper.pdf).
+* [security] [HOUSTON: Real-Time Anomaly Detection of Attacks against Ethereum DeFi Protocols](https://www.ndss-symposium.org/wp-content/uploads/2026-f1534-paper.pdf).
+* [security] [Light into Darkness: Demystifying Profit Strategies Throughout the MEV Bot Lifecycle](https://www.ndss-symposium.org/wp-content/uploads/2026-s506-paper.pdf).
+* [security] [MEVisor: High-Throughput MEV Discovery in DEXs with GPU Parallelism](https://www.ndss-symposium.org/wp-content/uploads/2026-f93-paper.pdf).
+* [security] [Pallas and Aegis: Rollback Resilience in TEE-Aided Blockchain Consensus](https://www.ndss-symposium.org/wp-content/uploads/2026-f2443-paper.pdf).
+* [security] [Validity Is Not Enough: Uncovering the Security Pitfall in Chainlink's Off-Chain Reporting Protocol](https://www.ndss-symposium.org/wp-content/uploads/2026-f458-paper.pdf).
+* [security] [Phishing in Wonderland: Evaluating Learning-Based Ethereum Phishing Transaction Detection and Pitfalls](https://www.ndss-symposium.org/wp-content/uploads/2026-f694-paper.pdf).
+* [security] [CtPhishCapture: Uncovering Credential-Theft-Based Phishing Scams Targeting Cryptocurrency Wallets](https://www.ndss-symposium.org/wp-content/uploads/2026-f2854-paper.pdf).
+* [security] [Scalable Off-Chain Auctions](https://www.ndss-symposium.org/wp-content/uploads/2026-s410-paper.pdf).
 
 ### ndss2025
 * [security] [Alba: The Dawn of Scalable Bridges for Blockchains](https://eprint.iacr.org/2024/197.pdf).
-* [security] [Anonymity Schemes Used by Cryptocurrencies](https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_s241_paper.pdf).
 * [security] [Eclipse Attacks on Monero's Peer-to-Peer Network](https://www.ndss-symposium.org/wp-content/uploads/2025-95-paper.pdf).
 * [LLM] [PropertyGPT: LLM-driven Formal Verification of Smart Contracts through Retrieval-Augmented Property Generation](https://arxiv.org/pdf/2405.02580).
 * [security] [MTZK: Testing and Exploring Bugs in Zero-Knowledge (ZK) Compilers](https://www.ndss-symposium.org/wp-content/uploads/2025-530-paper.pdf).
-* [security] [Silence False Alarms: Identifying Anti-Reentrancy Patterns on Ethereum to Refine Smart Contract Reentrancy Detection]().
+* [security] [Silence False Alarms: Identifying Anti-Reentrancy Patterns on Ethereum to Refine Smart Contract Reentrancy Detection](https://www.ndss-symposium.org/wp-content/uploads/2025-167-paper.pdf).
 * [security] [Dissecting Payload-based Transaction Phishing on Ethereum](https://arxiv.org/pdf/2409.02386).
-* [security] [Manifoldchain: Maximizing Blockchain Throughput via Bandwidth-Clustered Sharding]().
+* [security] [Manifoldchain: Maximizing Blockchain Throughput via Bandwidth-Clustered Sharding](https://www.ndss-symposium.org/wp-content/uploads/2025-28-paper.pdf).
 * [security] [Siniel: Distributed Privacy-Preserving zkSNARK](https://eprint.iacr.org/2024/1803.pdf).
 * [security] [The Forking Way: When TEEs Meet Consensus](https://arxiv.org/abs/2412.00706) | **[MyTLDR](TLDR.md#25_2_25)**.
-* [security] [Kronos: A Secure and Generic Sharding Blockchain Consensus with Optimized Overhead]().
+* [security] [Kronos: A Secure and Generic Sharding Blockchain Consensus with Optimized Overhead](https://www.ndss-symposium.org/wp-content/uploads/2025-472-paper.pdf).
 * [security] [Exploring User Perceptions of Security Auditing in the Web3 Ecosystem](https://www.ndss-symposium.org/wp-content/uploads/2025-775-paper.pdf).
 
 ### ndss2024 
@@ -360,6 +414,7 @@
 
 ### ndss2023 
 
+* [security] [On the Anonymity of Peer-To-Peer Network Anonymity Schemes Used by Cryptocurrencies](https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_s241_paper.pdf).
 * [security] [Double and Nothing: Understanding and Detecting Cryptocurrency Giveaway Scams](https://double-and-nothing.github.io/) | **[MyTLDR](TLDR.md#23_8_30)**.
 * [security] [Partitioning Ethereum without Eclipsing It](https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f465_paper.pdf).
 * [security] [LOKI: State-Aware Fuzzing Framework for the Implementation of Blockchain Consensus Protocols](https://www.ndss-symposium.org/wp-content/uploads/2023/02/ndss2023_f78_paper.pdf).
@@ -391,7 +446,7 @@
 
 ## FAST
 * [FAST2025] [Maat: Analyzing and Optimizing Overcharge on Blockchain Storage](https://www.usenix.org/system/files/fast25-he.pdf).
-* [FAST2024] [COLE: A Column-based Learned Storage for Blockchain Systems](papers/fast23_cole.pdf).
+* [FAST2024] [COLE: A Column-based Learned Storage for Blockchain Systems](https://www.usenix.org/system/files/fast24-zhang_ce.pdf).
 
 ---
 
@@ -399,7 +454,7 @@
 ([24](#atc2024),[22](#atc2022),[21](#atc2021))
 
 * [ATC24] [SlimArchive: A Lightweight Architecture for Ethereum Archive Nodes](https://www.usenix.org/system/files/atc24-feng-hang.pdf).
-* [ATC22] [An Off-The-Chain Execution Environment for Scalable Testing and Profiling of Smart Contracts](https://www.usenix.org/system/files/atc21-kim-yeonsoo.pdf).
+* [ATC21] [An Off-The-Chain Execution Environment for Scalable Testing and Profiling of Smart Contracts](https://www.usenix.org/system/files/atc21-kim-yeonsoo.pdf).
 * [ATC21] [RainBlock: Faster Transaction Processing in Public Blockchains](https://www.usenix.org/system/files/atc21-ponnapalli.pdf).
 * [ATC20] [A decentralized blockchain with high throughput and fast confirmation](https://www.usenix.org/system/files/atc20-li-chenxing.pdf).
 
@@ -407,7 +462,7 @@
 
 ## EUROSYS
 
-* [EUROSYS26] [Ethane: Debloating State Data using Compact Trie for Account-based Blockchain]().
+* [EUROSYS26] [Ethane: Debloating State Data using Compact Trie for Account-based Blockchain](https://doi.org/10.1145/3767295.3769340).
 * [EUROSYS25] [ParallelEVM: Operation-Level Concurrent Transaction Execution for EVM-Compatible Blockchains](http://www.malgenomeproject.org/papers/EuroSys_2025_ParallelEVM.pdf).
 * [EUROSYS23] [Diablo: A Benchmark Suite for Blockchains](https://6788543.fs1.hubspotusercontent-na1.net/hubfs/6788543/Eurosys23-Diablo.pdf) | **[MyTLDR](TLDR.md#23_9_29)**.
 * [EUROSYS22] [Ethanos: efficient bootstrapping for full nodes on account-based blockchain](https://dl.acm.org/doi/pdf/10.1145/3447786.3456231).
@@ -432,30 +487,29 @@
 
 
 ### 2026
+* [security] [SmartCoder-R1: Towards Secure and Explainable Smart Contract Generation with Security-Aware Group Relative Policy Optimization](https://arxiv.org/pdf/2509.09942).
+* [security] [Adaptive Mutation Scheduling with Deep Reinforcement Learning for Smart Contract Fuzzing](https://doi.org/10.1145/3808121).
+* [security] [Thought Is All You Need: Smart Contract Vulnerability Detection with Thought-Augmented Large Language Model](https://doi.org/10.1145/3808141).
 * [security] [ChainDelta: Automatic Patch-Based Exploit Generation for Ethereum with Fuzzing Agents]().
-* [security] [SmartIFSyn: Automated Information Flow Security Policy Synthesis for Smart Contracts]().
-* [security] [SmarTrim: Symbolic Execution for Smart Contracts Powered by Redundant Transaction-Sequence Pruning]().
-* [security] [AllocScope: Towards Automated Vetting of Allocation Manipulation in Smart Contracts]().
-* [security] [Verifying Smart Contract Security against Re-entrancy Attacks through Relational Value Analysis]().
-* [security] [Detecting Code-Comment Inconsistencies in Smart Contracts by Combining LLM and Program Analysis]().
-* [security] [WalleTruth: Visual-Oriented Software Testing for Web3 Wallet Browser Extensions]().
-* [security] [Towards Automated Smart Contract Generation: Evaluation, Benchmarking, and Retrieval-Augmented Repair]().
-* [security] [ChainDelta: Automatic Patch-Based Exploit Generation for Ethereum with Fuzzing Agents]().
-* [security] [Odyssey: Hunting Smart Contract Vulnerabilities with Fine-grained State Modeling and Exploration]().
-* [security] [SCPatcher: Automated Smart Contract Code Repair via Retrieval-Augmented Generation and Knowledge Graph]().
+* [security] [SmartIFSyn: Automated Information Flow Security Policy Synthesis for Smart Contracts](https://doi.org/10.1145/3797123).
+* [security] [SmarTrim: Symbolic Execution for Smart Contracts Powered by Redundant Transaction-Sequence Pruning](https://doi.org/10.1145/3797074).
+* [security] [AllocScope: Towards Automated Vetting of Allocation Manipulation in Smart Contracts](https://doi.org/10.1145/3803437.3805223).
+* [security] [Verifying Smart Contract Security against Re-entrancy Attacks through Relational Value Analysis](https://doi.org/10.1145/3797093).
+* [security] [Detecting Code-Comment Inconsistencies in Smart Contracts by Combining LLM and Program Analysis](https://doi.org/10.1145/3808112).
+* [security] [WalleTruth: Visual-Oriented Software Testing for Web3 Wallet Browser Extensions](https://doi.org/10.1145/3797150).
+* [security] [Towards Automated Smart Contract Generation: Evaluation, Benchmarking, and Retrieval-Augmented Repair](https://doi.org/10.1145/3797068).
+* [security] [Odyssey: Hunting Smart Contract Vulnerabilities with Fine-Grained State Modeling and Exploration](https://doi.org/10.1145/3808160).
+* [security] [SCPatcher: Automated Smart Contract Code Repair via Retrieval-Augmented Generation and Knowledge Graph](https://arxiv.org/pdf/2604.00687).
 
 ### 2025
 
-* [security] [Smart-LLaMA-DPO: Reinforced Large Language Model for Explainable Smart Contract Vulnerability Detection](https://arxiv.org/abs/2506.18245).
-* [security] [SoK: A Taxonomic Analysis of DeFi Rug Pulls: Types, Dataset, and Tool Assessment]().
 * [security] [Smart Contract Fuzzing Towards Profitable Vulnerabilities](https://arxiv.org/pdf/2501.08834).
-* [security] [Detecting Smart Contract State-Inconsistency Bugs via Flow Divergence and Multiplex Symbolic Execution]().
+* [security] [Detecting Smart Contract State-Inconsistency Bugs via Flow Divergence and Multiplex Symbolic Execution](https://doi.org/10.1145/3715712).
 * [security] [LookAhead: Preventing DeFi Attacks via Unveiling Adversarial Contracts](https://dl.acm.org/doi/abs/10.1145/3729353).
-* [security] [SmartShot: Hunt Hidden Vulnerabilities in Smart Contracts using Mutable Snapshots]().
-* [security] [Clone Detection for Smart Contracts: How Far Are We?]().
-* [security] [Automated and Accurate Token Transfer Identification and Its Applications in Cryptocurrency Security]().
-* [security] [VERITE: A Profit-Centric Smart Contract Fuzzing Framework]().
-* [security] [DiSCo: Towards Decompiling EVM Bytecode to Source Code using Large Language Models]().
+* [security] [SmartShot: Hunt Hidden Vulnerabilities in Smart Contracts using Mutable Snapshots](https://doi.org/10.1145/3715714).
+* [security] [Clone Detection for Smart Contracts: How Far Are We?](https://doi.org/10.1145/3715776).
+* [security] [Automated and Accurate Token Transfer Identification and Its Applications in Cryptocurrency Security](https://doi.org/10.1145/3715766).
+* [security] [DiSCo: Towards Decompiling EVM Bytecode to Source Code using Large Language Models](https://doi.org/10.1145/3729373).
 
 ### 2024
 
@@ -501,8 +555,17 @@
 
 ## ISSTA
 
+### 2026
+
+* [security] [EventSpec: Defining and Detecting Event-Semantic Issues in Blockchain Ecosystems](https://arxiv.org/pdf/2609.07865).
+* [security] [Augmenting Multi-technique Static Analysis with Large Language Models: A Neuro-symbolic Approach to Smart Contract Vulnerability Detection](https://doi.org/10.1145/3832222).
+* [security] [Belobog: Move Language Fuzzing Framework for Real-World Smart Contracts](https://arxiv.org/pdf/2512.02918).
+* [security] [RPCSpecter: Detecting Blockchain RPC Bugs through a Specification-Driven, Constraint-Aware Fuzzing Approach](https://doi.org/10.1145/3832105).
+* [security] [SmartDecompiler-R1: Enhancing Faithful and Explainable Smart Contract Bytecode Decompilation with Reinforcement Learning](https://doi.org/10.1145/3832257).
+
 ### 2025
 
+* [security] [Why Does My Transaction Fail? A First Look at Failed Transactions on the Solana Blockchain](https://arxiv.org/pdf/2504.18055).
 * [security] [Automated Attack Synthesis for Constant Product Market Makers](https://arxiv.org/pdf/2404.05297)
 * [security] [Copy-and-Paste? Identifying EVM-Inequivalent Code Smells in Multi-chain Reuse Contracts](https://arxiv.org/pdf/2504.07589)
 * [security] [OpDiffer: LLM-Assisted Opcode-Level Differential Testing of Ethereum Virtual Machine](https://arxiv.org/pdf/2504.12034)
@@ -567,33 +630,37 @@
 
 ### 2026
 
-* [security] [Breaking the Isolation: Coordinated Multi-agent Fuzzing for Smart Contracts with Multi-dimensional Objective Learning]().
-* [security] [Evidence-Grounded Logic Vulnerability Detection for Smart Contracts via Runtime Context Reasoning]().
-* [security] [	SecChain: Operationalizing Security Guidelines for Multi-agent Smart Contract Generation]().
+* [security] [Smart Contract Synthesis via Multi-modal Specifications](https://doi.org/10.1145/3832783.3837430).
+* [security] [Zero-Knowledge VMs: Security and Usability in Practice](https://doi.org/10.1145/3832783.3837500).
+* [security] [SpecTrum: Specification-Guided Differential Fuzzing for Ethereum Consensus Clients](https://arxiv.org/pdf/2608.17738).
+* [security] [Demystifying Solana Bots: From GitHub Blueprints to On-Chain Fingerprints](https://arxiv.org/pdf/2607.28424).
+* [security] [Breaking the Isolation: Coordinated Multi-agent Fuzzing for Smart Contracts with Multi-dimensional Objective Learning](https://doi.org/10.1145/3832783.3837466).
+* [security] [Evidence-Grounded Logic Vulnerability Detection for Smart Contracts via Runtime Context Reasoning](https://doi.org/10.1145/3832783.3837471).
+* [security] [SecChain: Operationalizing Security Guidelines for Multi-agent Smart Contract Generation](https://doi.org/10.1145/3832783.3837480).
 
 ### 2025
 
-* [security] [SolContractEval: A Benchmark for Evaluating Contract-Level Solidity Code Generation]().
-* [security] [ScaleCirc: Scaling the Analysis over Circom Circuits]().
-* [security] [SSR: Safeguarding Staking Rewards by Defining and Detecting Logical Defects in DeFi Staking]().
-* [security] [Democratizing the Cryptocurrency Ecosystem by Just-In-Time Transformation of Mining Programs]().
-* [security] [PROMFUZZ: Leveraging LLM-Driven and Bug-Oriented Composite Analysis for Detecting Functional Bugs in Smart Contracts]().
-* [security] [Leveraging Mixture-of-Experts Framework for Smart Contract Vulnerability Repair with Large Language Model]().
-* [security] [Finding Insecure State Dependency in DApps via Multi-Source Tracing and Semantic Enrichment]().
-* [security] [Detecting Various DeFi Price Manipulations with LLM Reasoning]().
-* [security] [Why Is My Transaction Risky? Understanding Smart Contract Semantics and Interactions in the NFT Ecosystem]().
-* [security] [Soleker: Uncovering Vulnerabilities in Solana Smart Contracts]().
-* [security] [PrefGen: A Preference-Driven Methodology for Secure Yet Gas-Efficient Smart Contract Generation]().
-* [security] [Have We Solved Access Control Vulnerability Detection in Smart Contracts? A Benchmark Study]().
-* [security] [Demystifying OpenZeppelin's Own Vulnerabilities and Analyzing Their Propagation in Smart Contracts]().
-* [security] [ACTaint: Agent-Based Taint Analysis for Access Control Vulnerabilities in Smart Contracts]().
+* [security] [SolContractEval: A Benchmark for Evaluating Contract-Level Solidity Code Generation](https://arxiv.org/pdf/2509.23824).
+* [security] [ScaleCirc: Scaling the Analysis over Circom Circuits](https://doi.org/10.1109/ase63991.2025.00124).
+* [security] [SSR: Safeguarding Staking Rewards by Defining and Detecting Logical Defects in DeFi Staking](https://doi.org/10.1109/ase63991.2025.00054).
+* [security] [Democratizing the Cryptocurrency Ecosystem by Just-In-Time Transformation of Mining Programs](https://doi.org/10.1109/ase63991.2025.00040).
+* [security] [PromFuzz: Leveraging LLM-Driven and Bug-Oriented Composite Analysis for Detecting Functional Bugs in Smart Contracts](https://doi.org/10.1109/ase63991.2025.00091).
+* [security] [Leveraging Mixture-of-Experts Framework for Smart Contract Vulnerability Repair with Large Language Model](https://doi.org/10.1109/ase63991.2025.00140).
+* [security] [Finding Insecure State Dependency in DApps via Multi-Source Tracing and Semantic Enrichment](https://doi.org/10.1109/ase63991.2025.00129).
+* [security] [Detecting Various DeFi Price Manipulations with LLM Reasoning](https://doi.org/10.1109/ase63991.2025.00149).
+* [security] [Why Is My Transaction Risky? Understanding Smart Contract Semantics and Interactions in the NFT Ecosystem](https://doi.org/10.1109/ase63991.2025.00172).
+* [security] [Soleker: Uncovering Vulnerabilities in Solana Smart Contracts](https://doi.org/10.1109/ase63991.2025.00209).
+* [security] [PrefGen: A Preference-Driven Methodology for Secure Yet Gas-Efficient Smart Contract Generation](https://doi.org/10.1109/ase63991.2025.00034).
+* [security] [Have We Solved Access Control Vulnerability Detection in Smart Contracts? A Benchmark Study](https://doi.org/10.1109/ase63991.2025.00166).
+* [security] [Demystifying OpenZeppelin’s Own Vulnerabilities and Analyzing Their Propagation in Smart Contracts](https://doi.org/10.1109/ase63991.2025.00083).
+* [security] [ACTaint: Agent-Based Taint Analysis for Access Control Vulnerabilities in Smart Contracts](https://doi.org/10.1109/ase63991.2025.00210).
 * [security] [VeriExploit: Automatic Bug Reproduction in Smart Contracts via LLMs and Formal Methods]().
 * [security] [Learning from the Past: Real-World Exploit Migration for Smart Contract PoC Generation]().
-* [security] [FaultSeeker: LLM-Empowered Framework for Blockchain Transaction Fault Localization]().
-* [security] [HighGuard: Cross-Chain Business Logic Monitoring of Smart Contract]().
+* [security] [Faultseeker: LLM-Empowered Framework for Blockchain Transaction Fault Localization](https://doi.org/10.1109/ase63991.2025.00017).
 
 ### 2024
 
+* [security] [HighGuard: Cross-Chain Business Logic Monitoring of Smart Contracts](https://doi.org/10.1145/3691620.3695356).
 * [security] [AdvSCanner: Generating Adversarial Smart Contracts to Exploit Reentrancy Vulnerabilities Using LLM and Static Analysis]().
 * [security] [COBRA: Interaction-Aware Bytecode-Level Vulnerability Detector for Smart Contracts]().
 * [security] [Semantic Sleuth: Identifying Ponzi Contracts via Large Language Models]().
@@ -652,35 +719,34 @@
 * [security] [USCSA: Evolution-Aware Security Analysis for Proxy-Based Upgradeable Smart Contracts](https://arxiv.org/pdf/2512.08372)
 * [security] [One Signature, Multiple Payments: Demystifying and Detecting Signature Replay Vulnerabilities in Smart Contracts](https://arxiv.org/pdf/2511.09134).
 * [security] [Enforcing Control Flow Integrity on DeFi Smart Contracts](https://www.eecg.utoronto.ca/~veneris/ICSE26.pdf).
-* [security] [EchoFuzz: Empowering Smart Contract Fuzzing with Large Language Models]().
-* [security] [FORGE: An LLM-driven Framework for Large-Scale Smart Contract Vulnerability Dataset Construction]().
-* [security] [Boosting Gas Revenues of Ethereum Miners]().
-* [program language] [Precise Static Identification of Ethereum Storage Variables]()
-* [security] [Bounded Exhaustive Random Program Generation for Testing Solidity Compilers]().
-* [security] [Is My RPC Response Reliable? Detecting RPC Bugs in Blockchain Client under Context]().
-* [security] [OctopusGuard: K-Line Enhanced Token Scam Detector Powered by Multimodal LLMs]().
-* [security] [GenDetect: Generalizing Reactive Detection for Resilience Against Imitative DeFi Attack Cascade]().
+* [security] [EchoFuzz: Empowering Smart Contract Fuzzing with Large Language Models](https://arxiv.org/pdf/2609.14475).
+* [security] [FORGE: An LLM-driven Framework for Large-Scale Smart Contract Vulnerability Dataset Construction](https://arxiv.org/pdf/2506.18795).
+* [security] [Boosting Gas Revenues of Ethereum Miners](https://doi.org/10.1145/3744916.3787770).
+* [program language] [Precise Static Identification of Ethereum Storage Variables](https://doi.org/10.1145/3744916.3773121)
+* [security] [Bounded Exhaustive Random Program Generation for Testing Solidity Compilers](https://arxiv.org/pdf/2503.20332).
+* [security] [Is My RPC Response Reliable? Detecting RPC Bugs in Blockchain Client under Context](https://arxiv.org/pdf/2601.21593).
+* [security] [OctopusGuard: K-Line Enhanced Token Scam Detector Powered by Multimodal LLMs](https://doi.org/10.1145/3744916.3787845).
+* [security] [GenDetect: Generalizing Reactive Detection for Resilience Against Imitative DeFi Attack Cascade](https://arxiv.org/pdf/2604.26094).
 
 ### 2025
 
-* [security] [ConsCS: Effective and Efficient Verification of Circom Circuits]().
-* [security] [Safeguarding DeFi Smart Contracts against Oracle Deviations]().
+* [security] [ConsCS: Effective and Efficient Verification of Circom Circuits](https://doi.org/10.1109/icse55347.2025.00200).
 * [security] [Hyperion: Unveiling DApp Inconsistencies using LLM and Dataflow-Guided Symbolic Execution](https://arxiv.org/pdf/2408.06037).
 * [security] [Demystifying and Detecting Cryptographic Defects in Ethereum Smart Contracts](https://arxiv.org/pdf/2408.04939) | **[MyTLDR](TLDR.md#24_12_03)**.
-* [LLM] [Combining Fine-Tuning and LLM-based Agents for Intuitive Smart Contract Auditing with Justifications]().
-* [security] [An Empirical Study of Proxy Smart Contracts at the Ethereum Ecosystem Scale]().
-* [security] [Fork State-Aware Differential Fuzzing for Blockchain Consensus Implementations]().
-* [security] [Automated Test Generation For Smart Contracts via On-Chain Test Case Augmentation and Migration]().
-* [security] [FairChecker: Detecting Fund-stealing Bugs in DeFi Protocols via Fairness Validation]().
-* [security] [Enhancing The Open Network: Definition and Automated Detection of Smart Contract Defects]().
-* [security] [Code Cloning in Solidity Smart Contracts: Prevalence, Evolution, and Impact on Development]().
+* [LLM] [Combining Fine-Tuning and LLM-Based Agents for Intuitive Smart Contract Auditing with Justifications](https://arxiv.org/pdf/2403.16073).
+* [security] [An Empirical Study of Proxy Contracts at the Ethereum Ecosystem Scale](https://doi.org/10.1109/icse55347.2025.00083).
+* [security] [Fork State-Aware Differential Fuzzing for Blockchain Consensus Implementations](https://doi.org/10.1109/icse55347.2025.00085).
+* [security] [Automated Test Generation For Smart Contracts via On-Chain Test Case Augmentation and Migration](https://doi.org/10.1109/icse55347.2025.00096).
+* [security] [FairChecker: Detecting Fund-Stealing Bugs in DeFi Protocols via Fairness Validation](https://doi.org/10.1109/icse55347.2025.00134).
+* [security] [Enhancing the Open Network: Definition and Automated Detection of Smart Contract Defects](https://doi.org/10.1109/icse55347.2025.00119).
+* [security] [Code Cloning in Solidity Smart Contracts: Prevalence, Evolution, and Impact on Development](https://doi.org/10.1109/icse55347.2025.00123).
 * [security] [Definition and Detection of Centralization Defects in Smart Contracts](https://arxiv.org/abs/2411.10169).
 * [security] [Chord: Towards a Unified Detection of Blockchain Transaction Parallelism Bugs](http://wingtecher.com/themes/WingTecherResearch/assets/papers/paper_from_25/chord_icse25.pdf).
-* [security] [FairChecker: Detecting Fund-stealing Bugs in DeFi Protocols via Fairness Validation]().
-* [security] [SmartReco: Detecting Read-Only Reentrancy via Fine-Grained Cross-DApp Analysis]().
+* [security] [Smartreco: Detecting Read-Only Reentrancy via Fine-Grained Cross-DApp Analysis](https://arxiv.org/pdf/2409.18468).
 
 ### 2024
 
+* [security] [Safeguarding DeFi Smart Contracts against Oracle Deviations](https://doi.org/10.1145/3597503.3639225).
 * [security] [SCVHunter: Smart Contract Vulnerability Detection Based on Heterogeneous Graph Attention Network]() | **[MyTLDR](TLDR.md#24_5_29)**.
 * [security] [FlashSyn: Flash Loan Attack Synthesis via Counter Example Driven Approximation](https://arxiv.org/pdf/2206.10708.pdf).
 * [security] [Stop Pulling my Rug: Exposing Rug Pull Risks in Crypto Token to Investors](http://www.wingtecher.com/themes/WingTecherResearch/assets/papers/Tokeer_CameraReady.pdf).
@@ -742,6 +808,8 @@
 
 ## OSDI
 
+* [OSDI26] [Equal Opportunity: A Correctness Condition for Ordered Consensus](https://www.usenix.org/system/files/osdi26-zhang-yunhao.pdf).
+* [OSDI25] [Deterministic Client: Enforcing Determinism on Untrusted Machine Code](https://www.usenix.org/system/files/osdi25-yedidia.pdf).
 * [OSDI23] [LVMT: An Efficient Authenticated Storage for Blockchain](https://www.usenix.org/system/files/osdi23-li-chenxing.pdf).
 * [OSDI21] [Finding Consensus Bugs in Ethereum via Multi-transaction Differential Fuzzing](https://www.usenix.org/system/files/osdi21-yang.pdf).
 
@@ -749,15 +817,27 @@
 
 ## INFOCOM
 
+### 2026
+
+* [Performance] [ShardTree: An Efficient Cross-Shard Protocol via Multi-party Virtual Payment Channel](https://doi.org/10.1109/infocom59046.2026.11571550).
+* [Performance] [Eth2.0-NA: Modeling Message Propagation to Optimize Mesh Size in Ethereum 2.0 Network](https://doi.org/10.1109/infocom59046.2026.11571391).
+* [Performance] [MVCX: An Efficient Multi-Version-Based Concurrency Control Scheme for Cross-Chain Smart Contract Transactions](https://doi.org/10.1109/infocom59046.2026.11571459).
+* [Performance] [FC-GUARD: Enabling Anonymous yet Compliant Fiat-to-Cryptocurrency Exchanges](https://doi.org/10.1109/infocom59046.2026.11571719).
+* [Performance] [Revisiting OCC in Permissioned Blockchain via Fast Re-Execution](https://doi.org/10.1109/infocom59046.2026.11571449).
+* [Performance] [FBP-Eth2.0: A Fast Block Propagation in Ethereum 2.0 via Parallel Execution and Proactive Compaction](https://doi.org/10.1109/infocom59046.2026.11571504).
+* [Performance] [JiangZiya: Dependency-aware Smart Contract Migration for Scalable Sharded Blockchains](https://doi.org/10.1109/infocom59046.2026.11571745).
+
 ### 2025
 
-* [Performance] [ContribChain: A Stress-Balanced Blockchain Sharding Protocol with Node Contribution Awareness]().
-* [Performance] [EC-Chain: Cost-Effective Storage Solution for Permissionless Blockchains]().
-* [Performance] [ConWatcher: Towards Adaptive and Label-Efficient Online Smart Contract Analysis in Blockchains]().
-* [Performance] [ExClique: An Express Consensus Algorithm for High-Speed Transaction Process in Blockchains]().
-* [Performance] [LBFT-DAG: a Swift, Leader-driven, DAG-based Consortium Blockchain with Byzantine Fault-tolerance]().
-* [Performance] [AIGC-CM: An Efficient and Scalable Blockchain Solution for AIGC Copyright Management]().
-* [Performance] [Justitia: An Incentive Mechanism Towards the Fairness of Cross-Shard Transactions]().
+* [Performance] [BrokerAS: Towards Fault-tolerant Atomic Cross-chain Swaps](https://doi.org/10.1109/infocom55648.2025.11044581).
+* [security] [ZKP-CapBAC: Capability-Based Access Control via On-Chain Zero-Knowledge Proofs for Cross-Domain Hiding Delegation Tree](https://doi.org/10.1109/infocom55648.2025.11044772).
+* [Performance] [ContribChain: A Stress-Balanced Blockchain Sharding Protocol with Node Contribution Awareness](https://doi.org/10.1109/infocom55648.2025.11044497).
+* [Performance] [EC-Chain: Cost-Effective Storage Solution for Permissionless Blockchains](https://doi.org/10.1109/infocom55648.2025.11044729).
+* [Performance] [ConWatcher: Towards Adaptive and Label-Efficient Online Smart Contract Analysis in Blockchains](https://doi.org/10.1109/infocom55648.2025.11044590).
+* [Performance] [ExClique: An Express Consensus Algorithm for High-Speed Transaction Process in Blockchains](https://doi.org/10.1109/infocom55648.2025.11044465).
+* [Performance] [LBFT-DAG: A Swift, Leader-Driven, DAG-Based Consortium Blockchain with Byzantine Fault-Tolerance](https://doi.org/10.1109/infocom55648.2025.11044629).
+* [Performance] [AIGC-CM: An Efficient and Scalable Blockchain Solution for AIGC Copyright Management](https://doi.org/10.1109/infocom55648.2025.11044774).
+* [Performance] [Justitia: An Incentive Mechanism Towards the Fairness of Cross-Shard Transactions](https://doi.org/10.1109/infocom55648.2025.11044722).
 
 
 ### 2024
@@ -806,6 +886,7 @@
 
 ### 2026
 
+* [security] [Alzo: Auto-Tuning with Reinforcement Learning for DAG-based Blockchains](https://doi.org/10.1145/3774904.3792448).
 * [security] [Eclipse Attacks on Ethereum’s Peer-to-Peer Network]().
 * [security] [The Promise vs. Reality of NFT Decentralization: An Empirical Study of Storage Strategies and Defects]().
 * [security] [On the Effectiveness of Mempool-based Transaction Auditing]().
@@ -1076,6 +1157,12 @@
 
 ## IMC
 
+### 2026
+
+* [security] [Large-Scale Measurement of NAT Traversal for the Decentralized Web: A Case Study of DCUtR in IPFS](https://doi.org/10.1145/3777912.3809138).
+* [security] [Stalled Cross-chain Transactions: Scale, Impacts, and Causes](https://doi.org/10.1145/3777912.3839782).
+* [security] [When Hunters Are Hunted: An In-Depth Empirical Study of MEV Bot Security](https://doi.org/10.1145/3777912.3809150).
+
 ### 2025
 
 * [security] [Quantifying the Threat of Sandwiching MEV on Jito: A Measurement of Solana’s Leading Validator Client](https://dl.acm.org/doi/epdf/10.1145/3730567.3764493).
@@ -1261,29 +1348,38 @@
 -----
 
 ## TOSEM
-* [TOSEM26] [Mining Invariants to Enhance Fuzzing for Detecting Functional Bugs in Smart Contracts]().
-* [TOSEM26] [Detecting Vulnerabilities in EOSIO Smart Contracts via Joint Static and Dynamic Feature Learning]()
-* [TOSEM26] [EquivSage: LLM-assisted Detection of EVM-Inequivalent Code Smells in Multi-chain Reuse Contracts]().
-* [TOSEM26] [SmarTrim: Symbolic Execution for Smart Contracts Powered by Redundant Transaction-Sequence Pruning]().
+* [TOSEM26] [FuncGuard: Function-level Smart Contract Generation through Context-aware and Self-verifying LLM Agents](https://doi.org/10.1145/3874203).
+* [TOSEM26] [MOS: Towards Effective Smart Contract Vulnerability Detection through Mixture-of-Experts Tuning of Large Language Models](https://arxiv.org/pdf/2504.12234).
+* [TOSEM26] [A Unified Framework for Function-Level Vulnerability Detection and Explanation in Smart Contracts](https://doi.org/10.1145/3840386).
+* [TOSEM26] [Decomposing Ponzi Schemes: Multi-aspect Lifecycle Analysis for Detecting Fraudulent Smart Contracts](https://doi.org/10.1145/3830472).
+* [TOSEM26] [A Systematisation of Transparency, Accountability and Understandability in Blockchain Smart Contracts](https://doi.org/10.1145/3810941).
+* [TOSEM26] [Understanding Inconsistent State Update Vulnerabilities in Smart Contracts](https://arxiv.org/pdf/2508.06192).
+* [TOSEM26] [WACANA: A Concolic Analyzer for Detecting On-chain Data Vulnerabilities in WASM Smart Contracts](https://arxiv.org/pdf/2412.03946).
+* [TOSEM26] [A Review of Learning-based Smart Contract Vulnerability Detection: A Perspective on Code Representation](https://doi.org/10.1145/3750042).
+* [TOSEM26] [Mining Invariants to Enhance Fuzzing for Detecting Functional Bugs in Smart Contracts](https://doi.org/10.1145/3849091).
+* [TOSEM26] [Detecting Vulnerabilities in EOSIO Smart Contracts via Joint Static and Dynamic Feature Learning](https://doi.org/10.1145/3849699)
+* [TOSEM26] [EquivSage: LLM-assisted Detection of EVM-Inequivalent Code Smells in Multi-chain Reuse Contracts](https://doi.org/10.1145/3841635).
 * [TOSEM26] [PoCo: Agentic Proof-of-Concept Exploit Generation for Smart Contracts](https://doi.org/10.1145/3816704).
 * [TOSEM23] [TokenAware: Accurate and Efficient Bookkeeping Recognition for Token Smart Contracts](https://dl.acm.org/doi/epdf/10.1145/3560263).
-* [TOSEM25] [Bytecode Obfuscation for Smart Contracts via Structural and Semantic Perturbation](https://dl.acm.org/doi/epdf/10.1145/3809489).
-* [TOMSE26] [As Long As I See It - OSVHunter: Understanding and Detecting Open-Secret Vulnerabilities in Smart Contracts](https://dl.acm.org/doi/epdf/10.1145/3806397).
-* [TOSEM25] [Empirical Analysis of Smart Contract Factories on EVM-compatible Chains]().
-* [TOSEM25] [SmartAuditFlow: A Dynamic Plan-Execute Framework for Advanced Smart Contract Security Analysis]().
-* [TOSEM25] [No More Hidden Pitfalls? Exposing Smart Contract Bad Practices with LLM-Powered Hybrid Analysis](https://csxqli.github.io/files/TOSEM25.pdf).
-* [TOSEM25] [Are Static Analysis Tools Still Working during the Evolution of Smart Contracts? A Comprehensive Empirical Study](https://dl.acm.org/doi/pdf/10.1145/3779429).
-* [TOMSE25] [MANDO-LLM: Heterogeneous Graph Transformers with Large Language Models for Smart Contract Vulnerability Detection]().
+* [TOSEM26] [Bytecode Obfuscation for Smart Contracts via Structural and Semantic Perturbation](https://dl.acm.org/doi/epdf/10.1145/3809489).
+* [TOSEM25] [When ChatGPT Meets Smart Contract Vulnerability Detection: How Far Are We?](https://arxiv.org/pdf/2309.05520).
+* [TOSEM25] [Towards Effective Detection of Ponzi Schemes on Ethereum with Contract Runtime Behavior Graph](https://arxiv.org/pdf/2406.00921).
+* [TOSEM26] [As Long As I See It—OSVHunter: Understanding and Detecting Open-Secret Vulnerabilities in Smart Contracts](https://dl.acm.org/doi/epdf/10.1145/3806397).
+* [TOSEM26] [Empirical Analysis of Smart Contract Factories on EVM-Compatible Chains](https://doi.org/10.1145/3787216).
+* [TOSEM26] [SmartAuditFlow: A Dynamic Plan-Execute Framework for Advanced Smart Contract Security Analysis](https://doi.org/10.1145/3785364).
+* [TOSEM26] [No More Hidden Pitfalls? Exposing Smart Contract Bad Practices with LLM-Powered Hybrid Analysis](https://csxqli.github.io/files/TOSEM25.pdf).
+* [TOSEM26] [Are Static Analysis Tools Still Working during the Evolution of Smart Contracts? A Comprehensive Empirical Study](https://dl.acm.org/doi/pdf/10.1145/3779429).
+* [TOSEM26] [MANDO-LLM: Heterogeneous Graph Transformers with Large Language Models for Smart Contract Vulnerability Detection](https://doi.org/10.1145/3765751).
 * [TOSEM25] [M2CVD: Enhancing Vulnerability Understanding through Multi-Model Collaboration for Code Vulnerability Detection](https://arxiv.org/abs/2406.05940).
-* [TOSEM25] [From Cryptic to Clear-Training on LLM Explanations to Detect Smart Contract Vulnerabilities](https://dl.acm.org/doi/pdf/10.1145/3765753).
-* [TOSEM25] [Detecting and Analyzing Fine-grained Third-party Library Dependencies in Solidity Smart Contracts](https://dl.acm.org/doi/pdf/10.1145/3765755).
-* [TOSEM25] [CCIHunter: Enhancing Smart Contract Code-Comment Inconsistencies Detection via Two-Stage Pre-training]().
-* [TOSEM23] [Enhancing Security and Acuity of Smart Contract Vulnerability Detection based on Federated Learning and BiLSTM-Attention]().
-* [TOSEM25] [Anomaly Detection Services for Blockchain Smart Contracts with Unknown Vulnerabilities]().
-* [TOSEM25] [PonziHunter: Hunting Ethereum Ponzi Contract via Static Analysis and Contrastive Learning on the Bytecode Level]().
-* [TOSEM25] [Characterizing Smart Contract Evolution]().
-* [TOSEM25] [Evaluating Explanations Needs in Blockchain Smart Contracts to Reconcile Surprises]().
-* [TOSEM] [Automating Comment Generation for Smart Contracts from Bytecode]().
+* [TOSEM26] [From Cryptic to Clear—Training on LLM Explanations to Detect Smart Contract Vulnerabilities](https://dl.acm.org/doi/pdf/10.1145/3765753).
+* [TOSEM26] [Detecting and Analyzing Fine-grained Third-party Library Dependencies in Solidity Smart Contracts](https://dl.acm.org/doi/pdf/10.1145/3765755).
+* [TOSEM26] [CCIHunter: Enhancing Smart Contract Code–Comment Inconsistencies Detection via Two-Stage Pre-Training](https://doi.org/10.1145/3764867).
+* [TOSEM26] [Enhancing Security and Acuity of Smart Contract Vulnerability Detection Based on Federated Learning and BiLSTM-Attention](https://doi.org/10.1145/3746061).
+* [TOSEM26] [Anomaly Detection Services for Blockchain Smart Contracts with Unknown Vulnerabilities](https://doi.org/10.1145/3744709).
+* [TOSEM26] [PonziHunter: Hunting Ethereum Ponzi Contract via Static Analysis and Contrastive Learning on the Bytecode Level](https://doi.org/10.1145/3735971).
+* [TOSEM25] [Characterizing Smart Contract Evolution](https://doi.org/10.1145/3719004).
+* [TOSEM25] [Evaluating the Need for Explanations in Blockchain Smart Contracts to Reconcile Surprises](https://doi.org/10.1145/3721283).
+* [TOSEM25] [Automating Comment Generation for Smart Contract from Bytecode](https://arxiv.org/pdf/2503.15270).
 * [TOSEM] [FunFuzz: A Function-oriented Fuzzer for Smart Contract Vulnerability Detection with High Effectiveness and Efficiency]().
 * [TOSEM] [CLFuzz: Vulnerability Detection of Cryptographic Algorithm Implementation via Semantic-Aware Fuzzing]().
 * [TOSEM23] [Semantic-enriched code knowledge graph to reveal unknowns in smart contract code reuse]().
@@ -1297,30 +1393,37 @@
 
 
 ## TSE
-* [TSE26] [Enhancing Blockchain Robustness through Efficient Feedback-Driven Chaos Engineering]().
-* [TSE26】[HKT-SmartAudit: Distilling Lightweight Models for Smart Contract Auditing]().
-* [TSE26】[Improving Gas Efficiency in Smart Contracts: Data-Driven Insights and LLM-Assisted Remediation]().
+* [TSE26] [Trace: Securing Smart Contract Repository Against Access Control Vulnerability](https://doi.org/10.1109/tse.2026.3660900).
+* [TSE26] [Toward Understanding Functional Bugs in EVM-Based Blockchain Systems](https://doi.org/10.1109/tse.2026.3685454).
+* [TSE26] [Towards Secure Program Partitioning for Smart Contracts With LLM’s In-Context Learning](https://doi.org/10.1109/tse.2026.3668858).
+* [TSE25] [Advanced Smart Contract Vulnerability Detection via LLM-Powered Multi-Agent Systems](https://doi.org/10.1109/tse.2025.3597319).
+* [TSE25] [MM-SCS: Leveraging Multimodal Features to Enhance Smart Contract Code Search](https://doi.org/10.1109/tse.2025.3531692).
+* [TSE25] [Augmenting Smart Contract Decompiler Output Through Fine-Grained Dependency Analysis and LLM-Facilitated Semantic Recovery](https://doi.org/10.1109/tse.2025.3623325).
+* [TSE25] [Finding Correctness Issues on Ethereum Verkle Tries via Preimage-Aware Differential Testing](https://doi.org/10.1109/tse.2025.3611956).
+* [TSE24] [ExplanaSC: A Framework for Determining Information Requirements for Explainable Blockchain Smart Contracts](https://doi.org/10.1109/tse.2024.3408632).
+* [TSE24] [DAppSCAN: Building Large-Scale Datasets for Smart Contract Weaknesses in DApp Projects](https://doi.org/10.1109/tse.2024.3383422).
+* [TSE26] [Enhancing Blockchain Robustness Through Efficient Feedback-Driven Chaos Engineering](https://doi.org/10.1109/tse.2026.3709769).
+* [TSE26] [Improving Gas Efficiency in Smart Contracts: Data-Driven Insights and LLM-Assisted Remediation](https://doi.org/10.1109/tse.2026.3658163).
 * [TSE26] [Do Automated Fixes Truly Mitigate Smart Contract Exploits?](https://ieeexplore.ieee.org/document/11197044).
-* [TSE25] [Who Is Pulling the Strings: Unveiling Smart Contract State Manipulation Attacks Through State-Aware Dataflow Analysis]().
-* [TSE25] [Improving Smart Contract Vulnerability Detection with Correlation-Driven Semi-Supervised Learning]().
-* [TSE25] [Satellite: Detecting and Analyzing Smart Contract Vulnerabilities caused by Subcontract Misuse]().
-* [TSE25] [ASTRO: Detecting Access Control Vulnerabilities in Smart Contracts via Graph Similarity Comparison]().
-* [TSE25] [Towards Exploring Developers' Struggles in Developing Upgradeable Smart Contracts]().
+* [TSE25] [Who Is Pulling the Strings: Unveiling Smart Contract State Manipulation Attacks Through State-Aware Dataflow Analysis](https://doi.org/10.1109/tse.2025.3605145).
+* [TSE26] [Improving Smart Contract Vulnerability Detection With Correlation-Driven Semi-Supervised Learning](https://doi.org/10.1109/tse.2025.3647014).
+* [TSE25] [Satellite: Detecting and Analyzing Smart Contract Vulnerabilities Caused by Subcontract Misuse](https://doi.org/10.1109/tse.2025.3613470).
+* [TSE25] [ASTRO: Detecting Access Control Vulnerabilities in Smart Contracts via Graph Similarity Comparison](https://doi.org/10.1109/tse.2025.3605988).
+* [TSE25] [Towards Exploring Developers’ Struggles in Developing Upgradeable Smart Contracts](https://doi.org/10.1109/tse.2025.3609077).
 * [TSE25] [VulFinder: Exploring Chaincode Vulnerabilities More Effectively and Efficiently Using Knowledge Graph Based Defect Pattern Matching]().
 * [TSE25] [ACFIX: Guiding LLMs with Mined Common RBAC Practices for Context-Aware Repair of Access Control Vulnerabilities in Smart Contracts](https://arxiv.org/abs/2403.06838).
 * [TSE25] [Understanding Security Issues in the DAO Governance Process]().
-* [TSE25] [Enhanced Smart Contract Vulnerability Detection via Graph Neural Networks: Achieving High Accuracy and Efficiency]().
+* [TSE25] [Enhanced Smart Contract Vulnerability Detection via Graph Neural Networks: Achieving High Accuracy and Efficiency](https://doi.org/10.1109/tse.2025.3570421).
 * [TSE25] [NumScout: Unveiling Numerical Defects in Smart Contracts using LLM-Pruning Symbolic Execution](https://arxiv.org/abs/2503.10041)
 * [TSE25] [SmartOracle: Generating Smart Contract Oracle via Fine-Grained Invariant Detection](https://arxiv.org/pdf/2406.10054).
-* [TSE25] [SmartUpdater: Enabling Transparent, Automated, and Secure Maintenance of Stateful Smart Contracts]().
-* [TSE25] [Understanding Security Issues in the DAO Governance Process]().
+* [TSE25] [SmartUpdater: Enabling Transparent, Automated, and Secure Maintenance of Stateful Smart Contracts](https://doi.org/10.1109/tse.2025.3548730).
 * [TSE24] [Unity is Strength: Enhancing Precision in Reentrancy Vulnerability Detection of Smart Contract Analysis Tools](https://arxiv.org/pdf/2402.09094).
-* [TSE24] [Unearthing Gas-Wasting Code Smells in Smart Contracts with Large Language Models]().
-* [TSE24] [SCAnoGenerator: Automatic Anomaly Injection for Ethereum Smart Contracts]().
-* [TSE24] [ContractCheck: Checking Ethereum Smart Contracts in Fine-Grained Level]().
+* [TSE25] [Unearthing Gas-Wasting Code Smells in Smart Contracts With Large Language Models](https://doi.org/10.1109/tse.2024.3491578).
+* [TSE24] [SCAnoGenerator: Automatic Anomaly Injection for Ethereum Smart Contracts](https://doi.org/10.1109/tse.2024.3464539).
+* [TSE24] [ContractCheck: Checking Ethereum Smart Contracts in Fine-Grained Level](https://doi.org/10.1109/tse.2024.3400294).
 * [TSE23] [Self-Admitted Technical Debt in Ethereum Smart Contracts: A Large-Scale Exploratory Study](https://ieeexplore.ieee.org/document/10164171)
 * [TSE23] [Combatting Front-Running in Smart Contracts: Attack Mining, Benchmark Construction and Vulnerability Detector Evaluation]().
-* [TSE23] [CRPWarner: Warning the Risk of Contract-related Rug Pull in DeFi Smart Contracts]().
+* [TSE24] [CRPWarner: Warning the Risk of Contract-Related Rug Pull in DeFi Smart Contracts](https://doi.org/10.1109/tse.2024.3392451).
 * [TSE21] [Aroc: An Automatic Repair Framework for On-Chain Smart Contracts]().
 * [TSE] [VulHunter: Hunting Vulnerable Smart Contracts at EVM Bytecode-Level via Multiple Instance Learning]().
 * [TSE] [Large-Scale Empirical Study of Inline Assembly on 7.6 Million Ethereum Smart Contracts](https://drive.google.com/file/d/111l8_vf7Gt7RxygjuBM8WQWLTQL700jY/view?pli=1).
@@ -1337,7 +1440,12 @@
 * [EMSE24] [A Large-Scale Exploratory Study on the Proxy Pattern in Ethereum](https://dl.acm.org/doi/10.1007/s10664-024-10485-1).
 
 ## TIFS
-* [TIFS26] [Adversarial Adaptation and Data Selection-Based Smart Contract Vulnerability Detection]().
+* [TIFS26] [LLAMA: Multi-Feedback Smart Contract Fuzzing Framework With LLM-Guided Seed Generation](https://doi.org/10.1109/tifs.2026.3666859).
+* [TIFS26] [Bridging Programmability, Efficiency, and Bounded Trust: A Hybrid Privacy-Preserving Smart Contract Framework](https://doi.org/10.1109/tifs.2026.3751578).
+* [TIFS26] [ParaVul: A Parallel Large Language Model and Retrieval-Augmented Framework for Smart Contract Vulnerability Detection](https://doi.org/10.1109/tifs.2026.3694661).
+* [TIFS26] [Adaptive Detection of Unknown Threats in Smart Contracts via Multimodal Self-Learning](https://doi.org/10.1109/tifs.2026.3723161).
+* [TIFS26] [HKT-SmartAudit: Distilling Lightweight Models for Smart Contract Auditing](https://doi.org/10.1109/tifs.2026.3683274).
+* [TIFS26] [Adversarial Adaptation and Data Selection-Based Smart Contract Vulnerability Detection](https://doi.org/10.1109/tifs.2026.3711815).
 * [TIFS26] [Scriptless Atomic Swap with Batch Processing]().
 * [TIFS26] [BlockAthena: A Scalable Approach for Long-Term Blockchain Crimes Analysis]().
 * [TIFS26] [Revealing Honeypots in High-Frequency Interactions on Decentralized Applications]().
@@ -1347,7 +1455,6 @@
 * [TIFS25] [Modeling the Performance-Security Trade-off of Gasper's Block Proposal Mechanism Under Latency-Driven Attacks]().
 * [TIFS25] [Multi-Leader Byzantine Fault Tolerance in Blockchain: Performance and Security]().
 * [TIFS25] [ScamSweeper: Detecting Illegal Accounts in Web3 Scams via Transactions Analysis](https://csxqli.github.io/files/ScamSweeper.pdf).
-* [TIFS25] [Pruning attention Heads based on Semantic and Code Structure for Smart Contract Vulnerability Detection]().
 * [TIFS25] [SightCVC: An Efficient and Compatible Multi-chain Transaction Protocol in Heterogeneous Blockchain Systems]().
 * [TIFS25] [sBugChecker: A Systematic Framework for Detecting Solidity Compiler-Introduced Bugs]().
 * [TIFS25] [Detecting DeFi Fraud with a Graph-Transformer Language Model]().
@@ -1355,12 +1462,11 @@
 * [TIFS25] [Profit or Deceit? Mitigating Pump and Dump in DeFi via Graph and Contrastive Learning]().
 * [TIFS25] [SAMamba: Structure-Aware Mamba for Ethereum Fraud Detection]().
 * [TIFS25] [Dissecting Blockchain Network Partitioning Attacks and Novel Defense for Bitcoin and Ethereum]().
-* [TIFS25] [SmartGuard: Making Prediction Verifiable through Transaction Sequences for Smart Contract Vulnerability Detection]().
-* [TIFS25] [Detecting Reentrancy Vulnerabilities for Solidity Smart Contracts with Contract Standards-Based Rules]().
+* [TIFS25] [SmartGuard: Making Prediction Verifiable Through Transaction Sequences for Smart Contract Vulnerability Detection](https://doi.org/10.1109/tifs.2025.3580224).
+* [TIFS25] [Detecting Reentrancy Vulnerabilities for Solidity Smart Contracts With Contract Standards-Based Rules](https://doi.org/10.1109/tifs.2025.3551535).
 * [TIFS25] [Across-Platform Detection of Malicious Cryptocurrency Accounts via Interaction Feature Learning]().
-* [TIFS25] [Secure Optimizations on Ethereum Bytecode Jump-Free Sequences]().
 * [TIFS24] [2DynEthNet: A Two-Dimensional Streaming Framework for Ethereum Phishing Scam Detection]().
-* [TIFS24] [Bringing Smart Contract Confidentiality via Trusted Hardware: Fact and Fiction]().
+* [TIFS25] [Bringing Smart Contract Confidentiality via Trusted Hardware: Fact and Fiction](https://doi.org/10.1109/tifs.2024.3484291).
 * [TIFS24] [Blockchain-based Convert Communication: A Detection Attack and Efficient Improvement]().
 * [TIFS24] [Who Stole My NFT? Investigating Web3 NFT Phishing Scams on Ethereum]().
 * [TIFS24] [Profitability Analysis of Time-Restricted Double-Spending Attack on PoW-based Large Scale Blockchains with the Aid of Multiple Attacks]().
@@ -1372,7 +1478,7 @@
 * [TIFS23] [Combatting Front-Running in Smart Contracts: Attack Mining, Benchmark Construction and Vulnerability Detector Evaluation]().
 * [TIFS23] [Fishing for Fraudsters: Uncovering Ethereum Phishing Gangs With Blockchain Data]().
 * [TIFS23] [Rethinking Smart Contract Fuzzing: Fuzzing With Invocation Ordering and Important Branch Revisiting](https://arxiv.org/pdf/2301.03943.pdf).
-* [TIFS23] [EVM-Shield: In-Contract State Access Control for Fast Vulnerability Detection and Prevention]().
+* [TIFS24] [EVM-Shield: In-Contract State Access Control for Fast Vulnerability Detection and Prevention](https://doi.org/10.1109/tifs.2024.3349852).
 * [TIFS23] [Towards Understanding Asset Flows in Crypto Money Laundering Through the Lenses of Ethereum Heists]().
 * [TIFS23] [sChain: An Efficient and Secure Solution for Improving Blockchain Storage]().
 * [TIFS23] [Breaking the Anonymity of Ethereum Mixing Services Using Graph Feature Learning]().
@@ -1382,23 +1488,40 @@
 * [TIFS22] [Rethinking Smart Contract Fuzzing: Fuzzing With Invocation Ordering and Important Branch Revisiting]().
 
 ## TDSC
-* [TDSC26] [BELMA: Integrating Formal Verification and Large Language Models for Enhanced Smart Contract Security]().
+* [TDSC26] [Multi-Modal and Multi-Scale Vulnerability Detection for Deployed Smart Contract Bytecode](https://doi.org/10.1109/tdsc.2026.3756528).
+* [TDSC26] [ForkSentry: LLM-enhanced Multi-agent Framework for Smart Contract Auditing in Forked Projects](https://doi.org/10.1109/tdsc.2026.3753410).
+* [TDSC26] [DSRA-GPF: Auditable Defense-Risk Semantic Alignment for Reducing Near-Miss False Positives in Smart Contract Vulnerability Detection](https://doi.org/10.1109/tdsc.2026.3755118).
+* [TDSC26] [Strategic Timing Games in Ethereum: An Empirical Study and Mitigation](https://doi.org/10.1109/tdsc.2026.3737958).
+* [TDSC26] [MISC: Flexible Data Management for Private Smart Contract](https://doi.org/10.1109/tdsc.2026.3701041).
+* [TDSC26] [MystChannel: Privacy-Preserving and Scalable Blockchain Multi-Party Payment Channels](https://doi.org/10.1109/tdsc.2026.3726493).
+* [TDSC26] [AHGT-DFD: Adaptive Hierarchical Graph Transformer for Dynamic Fraud Detection in Blockchain Networks](https://doi.org/10.1109/tdsc.2025.3625268).
+* [TDSC26] [Follow Your Money: Real-Time Transaction Tracking in Blockchain Trading Systems](https://doi.org/10.1109/tdsc.2026.3745093).
+* [TDSC26] [Bithoven: Formal Safety for Expressive Bitcoin Smart Contracts](https://doi.org/10.1109/tdsc.2026.3764550).
+* [TDSC26] [Realizing Quantum-Secure Proof-of-Stake Blockchain With Lattice-Based Weighted Threshold Signature](https://doi.org/10.1109/tdsc.2026.3656198).
+* [TDSC26] [ContractDB: Secure and Efficient Integration of Large Legacy Data With Blockchain DApps](https://doi.org/10.1109/tdsc.2026.3711164).
+* [TDSC26] [Pruning Attention Heads Based on Semantic and Code Structure for Smart Contract Vulnerability Detection](https://doi.org/10.1109/tdsc.2025.3607471).
+* [TDSC25] [Blockchain-Based Authenticated Stego-Channels and Application to Ethereum](https://doi.org/10.1109/tdsc.2024.3399696).
+* [TDSC25] [TSGN: Transaction Subgraph Networks Assisting Phishing Detection in Ethereum](https://doi.org/10.1109/tdsc.2025.3554215).
+* [TDSC25] [EZchain: A Secure Scalable Blockchain Protocol via Passive Sharding](https://doi.org/10.1109/tdsc.2024.3522342).
+* [TDSC25] [Secure Optimizations on Ethereum Bytecode Jump-Free Sequences](https://doi.org/10.1109/tdsc.2025.3536803).
+* [TDSC24] [SPCEX: Secure and Privacy-Preserving Cryptocurrency Exchange](https://doi.org/10.1109/tdsc.2024.3353541).
+* [TDSC26] [BELMA: Integrating Formal Verification and Large Language Models for Enhanced Smart Contract Security](https://doi.org/10.1109/tdsc.2026.3725656).
 * [TDSC26] [PandoraGuard: A Privacy Enhancement Framework for On-Chain Smart Contracts]().
-* [TDSC26] [FlashShield: Detecting Flash Loan Attacks in DeFi Using Hypergraph Neural Network]().
+* [TDSC26] [FlashShield: Detecting Flash Loan Attacks in DeFi Using Hypergraph Neural Network](https://doi.org/10.1109/tdsc.2026.3698115).
 * [TDSC26] [Reentrancy Vulnerability Detection in Smart Contracts Based on Adversarial Examples]().
-* [TDSC26] [Semi-Supervised and Transfer Learning-Based Smart Contract Vulnerability Detection]().
+* [TDSC26] [Semi-Supervised and Transfer Learning-Based Smart Contract Vulnerability Detection](https://doi.org/10.1109/tdsc.2026.3667186).
 * [TDSC25] [JANUS: A Difference-Oriented Analyzer for Financial Centralized Risks in Smart Contracts]().
-* [TDSC25] [Multi-Label Smart Contract Vulnerability Detection Using Graph Contrastive Learning with Multi-View Fusion]().
-* [TDSC25] [Unveiling Ethereum Mixing Services Using Enhanced Graph Structure Learning]().
+* [TDSC26] [Multi-Label Smart Contract Vulnerability Detection Using Graph Contrastive Learning With Multi-View Fusion](https://doi.org/10.1109/tdsc.2026.3656558).
+* [TDSC26] [Unveiling Ethereum Mixing Services Using Enhanced Graph Structure Learning](https://doi.org/10.1109/tdsc.2025.3640941).
 * [TDSC25] [A Decentralized Blockchain Transaction Verification Scheme in the Weighted Setting]().
 * [TDSC25] [Unveiling the Centralized Security Risks in Decentralized Ecosystems]().
-* [TDSC25] [Interaction-Aware Vulnerability Detection in Smart Contract Bytecodes]().
-* [TDSC25] [I Know Who Clones Your Code: Interpretable Smart Contract Similarity Detection]().
+* [TDSC26] [Interaction-Aware Vulnerability Detection in Smart Contract Bytecodes](https://doi.org/10.1109/tdsc.2025.3605773).
+* [TDSC25] [I Know Who Clones Your Code: Interpretable Smart Contract Similarity Detection](https://doi.org/10.1109/tdsc.2025.3598985).
 * [TDSC25] [BridgeGuard: Checking External Interaction Vulnerabilities in Cross-Chain Bridge Router Contracts Based on Symbolic Dataflow Analysis]().
-* [TDSC25] [Uncovering NFT Domain-Specific Defects on Smart Contract Bytecode]().
-* [TDSC25] [SmartTrans: Advanced Similarity Analysis for Detecting Vulnerabilities in Ethereum Smart Contracts]().
+* [TDSC25] [Uncovering NFT Domain-Specific Defects on Smart Contract Bytecode](https://doi.org/10.1109/tdsc.2025.3556285).
+* [TDSC25] [SmartTrans: Advanced Similarity Analysis for Detecting Vulnerabilities in Ethereum Smart Contracts](https://doi.org/10.1109/tdsc.2025.3547243).
 * [TDSC25] [A Moving Target DDoS Defense Approach in Consortium Blockchain]().
-* [TDSC25] [Multi-Signature and Game Based Blockchain Interoperability Oracle]().
+* [TDSC25] [Multi-Signature and Game Based Blockchain Interoperability Oracle](https://doi.org/10.1109/tdsc.2025.3542079).
 * [TDSC24] [HDWSA2: A Secure Hierarchical Deterministic Wallet Supporting Stealth Address and Signature Aggregation]().
 * [TDSC] [MFGSCOPE: A Lightweight Framework for Efficient Graph-based Analysis on Blockchain]().
 * [TDSC] [DeFiRanger: Detecting DeFi Price Manipulation Attacks]().
@@ -1411,97 +1534,216 @@
 
 
 ## Miscellaneous
-* [PODC] [FEAT: Fair and Efficient Adversarial Transaction Ordering]().
-* [FM] [Towards Formally Verified Smart Contracts Compilation]().
+* [AFT26] [BitVM: Quasi-Turing Complete Computation on Bitcoin](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.1/LIPIcs.AFT.2026.1.pdf).
+* [AFT26] [Privacy-Preserving Inclusion Lists](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.2/LIPIcs.AFT.2026.2.pdf).
+* [AFT26] [SoK: Cryptographic Key Recovery for Cryptoasset Custody and Financial Technologies](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.3/LIPIcs.AFT.2026.3.pdf).
+* [AFT26] [Gatling: Rapid-Fire Consensus from Parallel Composition](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.4/LIPIcs.AFT.2026.4.pdf).
+* [AFT26] [The Consensus Number of Untraceable Cryptocurrencies](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.5/LIPIcs.AFT.2026.5.pdf).
+* [AFT26] [Reserve Depletion and Security Runway in Proof-of-Stake Systems](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.6/LIPIcs.AFT.2026.6.pdf).
+* [AFT26] [The Cost of Secure Restaking vs. Proof-Of-Stake](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.7/LIPIcs.AFT.2026.7.pdf).
+* [AFT26] [StakeNote: A Proof-Of-Stake Protocol for CryptoNote Payments](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.8/LIPIcs.AFT.2026.8.pdf).
+* [AFT26] [Approximation and Hardness Results for the Parallel-Block Construction Problem](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.9/LIPIcs.AFT.2026.9.pdf).
+* [AFT26] [Not All Reads Are Conflicts: A Write-Only Analysis of the Sui Blockchain](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.10/LIPIcs.AFT.2026.10.pdf).
+* [AFT26] [SAMM: Sharded Automated Market Maker](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.11/LIPIcs.AFT.2026.11.pdf).
+* [AFT26] [Belief-Aware Pivotal Mechanism for DAO Committees](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.17/LIPIcs.AFT.2026.17.pdf).
+* [AFT26] [Just-In-Time Resale in an Ahead-Of-Time Auction for Faster Execution](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.20/LIPIcs.AFT.2026.20.pdf).
+* [AFT26] [Towards Decentralized Searcher Competition in MEV Markets](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.21/LIPIcs.AFT.2026.21.pdf).
+* [AFT26] [SoK: Encrypted Mempools Through the MEV Lens](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.22/LIPIcs.AFT.2026.22.pdf).
+* [AFT26] [RANDAO Manipulation in the Presence of MEV](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.23/LIPIcs.AFT.2026.23.pdf).
+* [AFT26] [To Wait or to Probe: Arbitrage Competition on High-Throughput Blockchains](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.24/LIPIcs.AFT.2026.24.pdf).
+* [AFT26] [Price of Censorship: Censorship Resistance and Throughput Under Rational Concurrent Proposers](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.26/LIPIcs.AFT.2026.26.pdf).
+* [AFT26] [The Execution Dilemma in Pessimistic Blockchains: Profitability XOR Fair Ordering](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.27/LIPIcs.AFT.2026.27.pdf).
+* [AFT26] [Inside Qubic’s Selfish Mining Campaign on Monero: Evidence, Tactics, and Limits](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.28/LIPIcs.AFT.2026.28.pdf).
+* [AFT26] [When Does Being Selfish Pay Off? Temporal Composability and Profitability in Selfish Mining](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.29/LIPIcs.AFT.2026.29.pdf).
+* [AFT26] [Optimal Reward Allocation via Proportional Splitting](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.30/LIPIcs.AFT.2026.30.pdf).
+* [AFT26] [Friend or Foe? Anomalous Peers in Monero’s P2P Network](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.31/LIPIcs.AFT.2026.31.pdf).
+* [AFT26] [Who Plays to Earn? Detecting Bots in Web3 Games via On-Chain Transactions Analysis](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.32/LIPIcs.AFT.2026.32.pdf).
+* [AFT26] [Pre-Model Representation Failures in GNN-Based Smart Contract Vulnerability Detection](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.33/LIPIcs.AFT.2026.33.pdf).
+* [AFT26] [EVM Workloads in the Wild: Evidence for Multi-Dimensional Gas Metering, State Growth, Delayed Execution, and Parallelism](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.34/LIPIcs.AFT.2026.34.pdf).
+* [AFT26] [Price Elasticity of Gas Demand on L1 and L2: Evidence from Ethereum and Arbitrum](https://drops.dagstuhl.de/storage/00lipics/lipics-vol395-aft2026/LIPIcs.AFT.2026.35/LIPIcs.AFT.2026.35.pdf).
+* [FC26] [Where Does MEV Really Come From? Revisiting CEX–DEX Arbitrage on Ethereum](https://fc26.ifca.ai/preproceedings/117.pdf).
+* [FC26] [A Theoretical Approach to Stablecoin Design via Price Windows: Stability and Reserve Depletion](https://fc26.ifca.ai/preproceedings/137.pdf).
+* [FC26] [Large-scale Blockchain Prototyping on a Single Machine](https://fc26.ifca.ai/preproceedings/26.pdf).
+* [FC26] [On Cryptographic Cheap Talk with Smart Contracts](https://fc26.ifca.ai/preproceedings/30.pdf).
+* [FC26] [Routing Attacks in Ethereum PoS: A Systematic Exploration](https://fc26.ifca.ai/preproceedings/220.pdf).
+* [FC26] [Does Your Blockchain Need Multidimensional Transaction Fees?](https://fc26.ifca.ai/preproceedings/212.pdf).
+* [FC26] [How To Make Delegated Payments on Bitcoin: A Question for the AI Agentic Future](https://fc26.ifca.ai/preproceedings/113.pdf).
+* [FC26] [Reuse of Public Keys Across UTXO and Account-Based Cryptocurrencies](https://fc26.ifca.ai/preproceedings/128.pdf).
+* [FC26] [LLMs as verification oracles for Solidity](https://fc26.ifca.ai/preproceedings/253.pdf).
+* [VLDB26] [Remora: Scale-out Deterministic Execution for Smart Contracts](https://www.vldb.org/pvldb/vol19/p3076-liu.pdf).
+* [VLDB26] [Private Data Collections: Enabling Data Privacy in Permissioned Blockchains](https://www.vldb.org/pvldb/vol19/p4263-natarajan.pdf).
+* [ICDE26] [Chubby: Robust Smart Contract Execution Against Dependency Over-Declaration](https://doi.org/10.1109/icde65706.2026.00119).
+* [ICDE26] [GECO: A Confidentiality-Preserving and High-Performance Permissioned Blockchain Framework for General Smart Contracts](https://doi.org/10.1109/icde65706.2026.00155).
+* [ICDE26] [Banknote-Chain: Achieving User-Incentivized Parallelism in Blockchain via a Banknote-Inspired Transaction Model](https://doi.org/10.1109/icde65706.2026.00055).
+* [ICDE26] [COLE+: Towards Practical Column-Based Learned Storage for Blockchain Systems](https://doi.org/10.1109/icde65706.2026.00132).
+* [ICDE26] [RoarChain: A Robust Sharding Blockchain System for Enterprise Consortium](https://doi.org/10.1109/icde65706.2026.00014).
+* [AFT25] [Zero-Knowledge Authenticator for Blockchain: Policy-Private and Obliviously Updateable](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.2/LIPIcs.AFT.2025.2.pdf).
+* [AFT25] [Blockchain Governance via Sharp Anonymous Multisignatures](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.5/LIPIcs.AFT.2025.5.pdf).
+* [AFT25] [Mechanism Design for Automated Market Makers](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.7/LIPIcs.AFT.2025.7.pdf).
+* [AFT25] [Money in Motion: Micro‑Velocity and Usage of Ethereum’s Liquid Staking Tokens](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.9/LIPIcs.AFT.2025.9.pdf).
+* [AFT25] [How Much Public Randomness Do Modern Consensus Protocols Need?](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.12/LIPIcs.AFT.2025.12.pdf).
+* [AFT25] [Nakamoto Consensus from Multiple Resources](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.16/LIPIcs.AFT.2025.16.pdf).
+* [AFT25] [Fully-Fluctuating Participation in Sleepy Consensus](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.17/LIPIcs.AFT.2025.17.pdf).
+* [AFT25] [From Permissioned to Proof-of-Stake Consensus](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.18/LIPIcs.AFT.2025.18.pdf).
+* [AFT25] [Two-Tier Black-Box Blockchains and Application to Instant Layer-1 Payments](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.19/LIPIcs.AFT.2025.19.pdf).
+* [AFT25] [Selfish Mining Under General Stochastic Rewards](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.20/LIPIcs.AFT.2025.20.pdf).
+* [AFT25] [Pool Formation in Oceanic Games: Shapley Value and Proportional Sharing](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.21/LIPIcs.AFT.2025.21.pdf).
+* [AFT25] [Single-Token vs Two-Token Blockchain Tokenomics](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.22/LIPIcs.AFT.2025.22.pdf).
+* [AFT25] [Transaction Fee Market Design for Parallel Execution](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.23/LIPIcs.AFT.2025.23.pdf).
+* [AFT25] [Multidimensional Blockchain Fees Are (Essentially) Optimal](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.24/LIPIcs.AFT.2025.24.pdf).
+* [AFT25] [Measuring CEX-DEX Extracted Value and Searcher Profitability: The Darkest of the MEV Dark Forest](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.26/LIPIcs.AFT.2025.26.pdf).
+* [AFT25] [Unravelling the Probabilistic Forest: Arbitrage in Prediction Markets](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.27/LIPIcs.AFT.2025.27.pdf).
+* [AFT25] [Optimistic MEV in Ethereum Layer 2s: Why Blockspace Is Always in Demand](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.28/LIPIcs.AFT.2025.28.pdf).
+* [AFT25] [Efficient Parallel Execution of Blockchain Transactions Leveraging Conflict Specifications](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.29/LIPIcs.AFT.2025.29.pdf).
+* [AFT25] [Trustless Bridges via Random Sampling Light Clients](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.31/LIPIcs.AFT.2025.31.pdf).
+* [AFT25] [4-Swap: Achieving Grief-Free and Bribery-Safe Atomic Swaps Using Four Transactions](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.32/LIPIcs.AFT.2025.32.pdf).
+* [AFT25] [PvpAMM: A Perpetual Market for Unbalanced Long-Short Positions](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.34/LIPIcs.AFT.2025.34.pdf).
+* [AFT25] [On-Chain Decentralized Learning and Cost-Effective Inference for DeFi Attack Mitigation](https://drops.dagstuhl.de/storage/00lipics/lipics-vol354-aft2025/LIPIcs.AFT.2025.35/LIPIcs.AFT.2025.35.pdf).
+* [FC25] [IvyAPC: Auditable Generalized Payment Channels](https://fc25.ifca.ai/preproceedings/277.pdf).
+* [FC25] [A Framework for Transaction Posting and Pricing for Layer 2 Blockchains](https://fc25.ifca.ai/preproceedings/319.pdf).
+* [FC25] [Verifying Jolt zkVM Lookup Semantics](https://fc25.ifca.ai/preproceedings/39.pdf).
+* [FC25] [A Composability Treatment of Bitcoin's Transaction Ledger with Variable Difficulty](https://fc25.ifca.ai/preproceedings/251.pdf).
+* [FC25] [Rapidash: Atomic Swaps Secure under User-Miner Collusion](https://fc25.ifca.ai/preproceedings/126.pdf).
+* [FC25] [Serial Monopoly on Blockchains with Quasi-patient Users](https://fc25.ifca.ai/preproceedings/48.pdf).
+* [FC25] [Pilotfish: Distributed Execution for Scalable Blockchains](https://fc25.ifca.ai/preproceedings/61.pdf).
+* [FC25] [Leveraging Homomorphic Encryption for Maximally Extractable Value (MEV) Mitigation: Enabling Blind Arbitrage on Decentralised Exchanges](https://fc25.ifca.ai/preproceedings/238.pdf).
+* [FC25] [Piercing the Veil of TVL: DeFi Reappraised](https://fc25.ifca.ai/preproceedings/94.pdf).
+* [FC25] [Transaction Fee Mechanism Design for Leaderless Blockchain Protocols](https://fc25.ifca.ai/preproceedings/223.pdf).
+* [FC25] [The Early Days of the Ethereum Blob Fee Market and Lessons Learnt](https://fc25.ifca.ai/preproceedings/101.pdf).
+* [FC25] [On the (in)security of Proofs-of-Space based Longest-Chain Blockchains](https://fc25.ifca.ai/preproceedings/294.pdf).
+* [FC25] [Reward Schemes and Committee Sizes in Proof of Stake Governance](https://fc25.ifca.ai/preproceedings/257.pdf).
+* [FC25] [A theoretical basis for MEV](https://fc25.ifca.ai/preproceedings/317.pdf).
+* [FC25] [The Latency Price of Threshold Cryptosystem in Blockchains](https://fc25.ifca.ai/preproceedings/37.pdf).
+* [VLDB25] [Seer: Accelerating Blockchain Transaction Execution by Fine-Grained Branch Prediction](https://www.vldb.org/pvldb/vol18/p822-xiao.pdf).
+* [VLDB25] [Optimal Sharding for Scalable Blockchains with Deconstructed SMR](https://www.vldb.org/pvldb/vol18/p2198-zhang.pdf).
+* [VLDB25] [Authenticated Aggregate Queries with Boolean Range Predicates on Blockchains](https://www.vldb.org/pvldb/vol18/p3615-sun.pdf).
+* [NSDI25] [Ladder: A Convergence-based Structured DAG Blockchain for High Throughput and Low Latency](https://www.usenix.org/system/files/nsdi25-hu.pdf).
+* [NSDI25] [Vegeta: Enabling Parallel Smart Contract Execution in Leaderless Blockchains](https://www.usenix.org/system/files/nsdi25-xu-tianjing.pdf).
+* [ICDE25] [VGQ: Enabling Verifiable Graph Queries on Blockchain Systems](https://doi.org/10.1109/icde65448.2025.00269).
+* [AFT24] [Cross Ledger Transaction Consistency for Financial Auditing](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.4/LIPIcs.AFT.2024.4.pdf).
+* [AFT24] [Proof of Diligence: Cryptoeconomic Security for Rollups](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.5/LIPIcs.AFT.2024.5.pdf).
+* [AFT24] [Analyzing and Benchmarking ZK-Rollups](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.6/LIPIcs.AFT.2024.6.pdf).
+* [AFT24] [DeFiAligner: Leveraging Symbolic Analysis and Large Language Models for Inconsistency Detection in Decentralized Finance](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.7/LIPIcs.AFT.2024.7.pdf).
+* [AFT24] [A Circuit Approach to Constructing Blockchains on Blockchains](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.8/LIPIcs.AFT.2024.8.pdf).
+* [AFT24] [Blockchain Space Tokenization](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.9/LIPIcs.AFT.2024.9.pdf).
+* [AFT24] [Optimal RANDAO Manipulation in Ethereum](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.10/LIPIcs.AFT.2024.10.pdf).
+* [AFT24] [Payment Censorship in the Lightning Network Despite Encrypted Communication](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.12/LIPIcs.AFT.2024.12.pdf).
+* [AFT24] [Musketeer: Incentive-Compatible Rebalancing for Payment Channel Networks](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.13/LIPIcs.AFT.2024.13.pdf).
+* [AFT24] [Privacy Comparison for Bitcoin Light Client Implementations](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.15/LIPIcs.AFT.2024.15.pdf).
+* [AFT24] [CrudiTEE: A Stick-And-Carrot Approach to Building Trustworthy Cryptocurrency Wallets with TEEs](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.16/LIPIcs.AFT.2024.16.pdf).
+* [AFT24] [Loss-Versus-Fair: Efficiency of Dutch Auctions on Blockchains](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.18/LIPIcs.AFT.2024.18.pdf).
+* [AFT24] [Optimizing Exit Queues for Proof-Of-Stake Blockchains: A Mechanism Design Approach](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.20/LIPIcs.AFT.2024.20.pdf).
+* [AFT24] [Searcher Competition in Block Building](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.21/LIPIcs.AFT.2024.21.pdf).
+* [AFT24] [Who Wins Ethereum Block Building Auctions and Why?](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.22/LIPIcs.AFT.2024.22.pdf).
+* [AFT24] [Adaptive Curves for Optimally Efficient Market Making](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.25/LIPIcs.AFT.2024.25.pdf).
+* [AFT24] [Competitive Policies for Online Collateral Maintenance](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.26/LIPIcs.AFT.2024.26.pdf).
+* [AFT24] [Thinking Fast and Slow: Data-Driven Adaptive DeFi Borrow-Lending Protocol](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.27/LIPIcs.AFT.2024.27.pdf).
+* [AFT24] [SoK: Attacks on DAOs](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.28/LIPIcs.AFT.2024.28.pdf).
+* [AFT24] [Transaction Fee Mechanism Design in a Post-MEV World](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.29/LIPIcs.AFT.2024.29.pdf).
+* [AFT24] [Profitable Manipulations of Cryptographic Self-Selection Are Statistically Detectable](https://drops.dagstuhl.de/storage/00lipics/lipics-vol316-aft2024/LIPIcs.AFT.2024.30/LIPIcs.AFT.2024.30.pdf).
+* [FC24] [Goldfish: No More Attacks on Ethereum](https://fc24.ifca.ai/preproceedings/7.pdf).
+* [FC24] [Light Clients for Lazy Blockchains](https://fc24.ifca.ai/preproceedings/32.pdf).
+* [FC24] [A Transaction-Level Model for Blockchain Privacy](https://fc24.ifca.ai/preproceedings/146.pdf).
+* [FC24] [LedgerHedger: Gas Reservation for Smart Contract Security](https://fc24.ifca.ai/preproceedings/53.pdf).
+* [FC24] [Optimal Dynamic Fees for Blockchain Resources](https://fc24.ifca.ai/preproceedings/181.pdf).
+* [FC24] [Blockchain Price vs. Quantity Controls](https://fc24.ifca.ai/preproceedings/139.pdf).
+* [FC24] [On-Chain Timestamps Are Accurate](https://fc24.ifca.ai/preproceedings/122.pdf).
+* [FC24] [SoK: A Stratified Approach to Blockchain Decentralization](https://fc24.ifca.ai/preproceedings/227.pdf).
+* [FC24] [DeFi composability as MEV non-interference](https://fc24.ifca.ai/preproceedings/114.pdf).
+* [VLDB24] [Utility-aware Payment Channel Network Rebalance](https://www.vldb.org/pvldb/vol17/p184-cheng.pdf).
+* [VLDB24] [A Blockchain System for Clustered Federated Learning with Peer-to-Peer Knowledge Transfer](https://www.vldb.org/pvldb/vol17/p966-hu.pdf).
+* [VLDB24] [Towards Full Stack Adaptivity in Permissioned Blockchains](https://www.vldb.org/pvldb/vol17/p1073-wu.pdf).
+* [VLDB23] [GriDB: Scaling Blockchain Database via Sharding and Off-Chain Cross-Shard Mechanism](https://www.vldb.org/pvldb/vol16/p1685-hong.pdf).
+* [VLDB23] [AdaChain: A Learned Adaptive Blockchain](https://www.vldb.org/pvldb/vol16/p2033-wu.pdf).
+* [PODC26] [FEAT: Fair and Efficient Adversarial Transaction Ordering](https://doi.org/10.1145/3796701.3815905).
+* [FM26] [Towards Formally Verified Smart Contracts Compilation](https://doi.org/10.1007/978-3-032-26220-2_13).
 * [ICBC26][TxLens: Scalable Real-Time Detection of Malicious Ethereum Transactions](https://tamer-abdelaziz.github.io/papers/TamerICBC2026.pdf).
-* [TPDS26] [Nexus: A Novel Transaction Processing Framework for Permissioned Blockchain]().
-* [TSC25] [Mind the Service: What Crypto Wallets Aren't Telling You]().
-* [TSC25] [Metamorphic Testing for Smart Contracts: A User-Behavior-Sequence-Aware Approach and Automation Tool]().
-* [NeurIPS25][BlockScan: Detecting Anomalies in Blockchain Transactions](https://arxiv.org/pdf/2410.04039).
+* [TPDS26] [Nexus: A Novel Transaction Processing Framework for Permissioned Blockchain](https://doi.org/10.1109/tpds.2026.3658222).
+* [TSC26] [Mind the Service: What Crypto Wallets Aren’t Telling You](https://doi.org/10.1109/tsc.2026.3656620).
+* [TSC25] [Metamorphic Testing for Smart Contracts: A User-Behavior-Sequence-Aware Approach and Automation Tool](https://doi.org/10.1109/tsc.2025.3622902).
+* [NeurIPS25][BlockScan: Detecting Anomalies in Blockchain Transactions](https://proceedings.neurips.cc/paper_files/paper/2025/file/9077569cab46b459225224fa4ab31f44-Paper-Conference.pdf).
 * [BCCA23][Schooling to Exploit Foolish Contracts](https://ieeexplore.ieee.org/document/10338924)
-* [TPDS24] [On Off-Chaining Smart Contract Runtime Protection: A Queuing Model Approach](). 
-* [TON25] [“One Model Fits All Nodes”: Neuron Activation Pattern Analysis-Based Attack Traffic Detection Framework for P2P Networks]().
-* [POMACS25] [The Last Survivor of PoS Pools: Staker's Dilemma]().
-* [TC25] [Tangram: Enabling Efficient and Balanced Dynamic Storage Extension on Sharding Blockchain Systems]().
-* [TON25] [One Model Fits All Nodes: Neuron Activation Pattern Analysis Based Attack Traffic Detection Framework for P2P Networks]().
-* [PPoPP25] [Crystality: A Programming Model for Smart Contracts on Parallel EVMs]()
-* [AAAI24] [Unveiling the Risks of NFT Promotion Scams](https://ojs.aaai.org/index.php/ICWSM/article/download/31395/33555).
-* [IEEE TR24] [Test Case Generation for Ethereum Smart Contracts Based on Cross-Contract Data Flow Analysis]().
-* [TPDS24] [SPARROW: Expediting Smart Contract Execution for Blockchain Sharding via Inter-shard Caching]().
+* [TPDS24] [On Off-Chaining Smart Contract Runtime Protection: A Queuing Model Approach](https://doi.org/10.1109/tpds.2024.3389153).
+* [TON25] [“One Model Fits All Nodes”: Neuron Activation Pattern Analysis-Based Attack Traffic Detection Framework for P2P Networks](https://doi.org/10.1109/ton.2025.3546735).
+* [POMACS25] [The Last Survivor of PoS Pools: Staker's Dilemma](https://doi.org/10.1145/3711704).
+* [TC25] [Tangram: Enabling Efficient and Balanced Dynamic Storage Extension on Sharding Blockchain Systems](https://doi.org/10.1109/tc.2025.3547622).
+* [PPoPP25] [Crystality: A Programming Model for Smart Contracts on Parallel EVMs](https://doi.org/10.1145/3710848.3710879).
+* [ICWSM24] [Unveiling the Risks of NFT Promotion Scams](https://ojs.aaai.org/index.php/ICWSM/article/download/31395/33555).
+* [IEEE TR25] [Test Case Generation for Ethereum Smart Contracts Based on Cross-Contract Data Flow Analysis](https://doi.org/10.1109/tr.2024.3494798).
+* [TPDS25] [Sparrow: Expediting Smart Contract Execution for Blockchain Sharding via Inter-Shard Caching](https://doi.org/10.1109/tpds.2024.3522016).
 * [ICDE25] [Know Your Account: Double Graph Inference-based Account De-anonymization on Ethereum](https://arxiv.org/pdf/2411.18875).
-* [ICDE25] [MEST: An Efficient Authenticated Secondary Index in Blockchain Systems]().
-* [SC24] [Toward High-Performance Blockchain System by Blurring the Line between Ordering and Execution]().
+* [ICDE25] [MEST: An Efficient Authenticated Secondary Index in Blockchain Systems](https://doi.org/10.1109/icde65448.2025.00126).
+* [SC24] [Toward High-Performance Blockchain System by Blurring the Line between Ordering and Execution](https://doi.org/10.1109/sc41406.2024.00033).
 * [CACM24] [A Brief History of Blockchain Interoperability](https://dl.acm.org/doi/pdf/10.1145/3648607).
-* [arxiv] [DogeFuzz: A Simple Yet Efficient Grey-box Fuzzer for Ethereum Smart Contracts](https://arxiv.org/pdf/2409.01788v1).
-* [CACM24] [Transaction Fee Mechanism Design]().
+* [SBSeg24] [DogeFuzz: A Simple Yet Efficient Grey-box Fuzzer for Ethereum Smart Contracts](https://arxiv.org/pdf/2409.01788).
+* [JACM24] [Transaction Fee Mechanism Design](https://doi.org/10.1145/3674143).
 * [arxiv] [Large Language Models for Blockchain Security: A Systematic Literature Review](https://arxiv.org/pdf/2403.14280.pdf).
 * [PPoPP23] [Block-STM: Scaling Blockchain Execution by Turning Ordering Curse to a Performance Blessing](https://arxiv.org/pdf/2203.06871).
-* [TC24] [GFBE: A Generalized and Fine-Grained Blockchain Evaluation Framework]().
-* [TC24] [BlockCompass: A Benchmarking Platform for Blockchain Performance]().
+* [TC24] [GFBE: A Generalized and Fine-Grained Blockchain Evaluation Framework](https://doi.org/10.1109/tc.2024.3349654).
+* [TC24] [BlockCompass: A Benchmarking Platform for Blockchain Performance](https://doi.org/10.1109/tc.2024.3404103).
 * [TC21] [Precise Dynamic Symbolic Execution for Nonuniform Data Access in Smart Contracts](https://rucsesec.github.io/papers/TC2021b.pdf).
 * [FM23] [Formal and Executable Semantics of the Ethereum Virtual Machine in Dafny](https://arxiv.org/pdf/2303.00152).
 * [arxiv] [DISL: Fueling Research with A Large Dataset of Solidity Smart Contracts](https://arxiv.org/pdf/2403.16861).
 * [ASPLOS22] [Who Goes First? Detecting Go Concurrency Bugs via Message Reordering](https://songlh.github.io/paper/gfuzz.pdf).
-* [DASFAA24] [DS-Ponzi: Anti-jamming Detection of Ponzi Scheme on Ethereum Utilizing Dynamic-Static Features of Smart Contract Codes]().
+* [DASFAA24] [DS-Ponzi: Anti-jamming Detection of Ponzi Scheme on Ethereum Utilizing Dynamic-Static Features of Smart Contract Codes](https://doi.org/10.1007/978-981-97-5575-2_5).
 * [TKDE24] [Unravelling Token Ecosystem of EOSIO Blockchain](https://arxiv.org/abs/2202.11201).
-* [WINE2023] [Routing MEV in Constant Function Market Makers]().
-* [TCAD2023] [A Semantic-Integrated LSM-Tree Based Key-Value Storage Engine for Blockchain Systems]().
+* [WINE2023] [Routing MEV in Constant Function Market Makers](https://doi.org/10.1007/978-3-031-48974-7_26).
+* [TCAD2023] [A Semantic-Integrated LSM-Tree-Based Key–Value Storage Engine for Blockchain Systems](https://doi.org/10.1109/tcad.2023.3348771).
 * [ISCA23] [An Algorithm and Architecture Co-design for Accelerating Smart Contracts in Blockchain](https://dl.acm.org/doi/pdf/10.1145/3579371.3589067).
 * [SODA23] [Foundations of Transaction Fee Mechanism Design](https://eprint.iacr.org/2021/1474.pdf).
 * [IEEE Computer] [The Multibillion Dollar Software Supply Chain of Ethereum](http://arxiv.org/pdf/2202.07029).
-* [ACM DTL] [Chaos Engineering of Ethereum Blockchain Clients In ACM Distributed Ledger Technologies: Research and Practice](http://oadoi.org/10.1145/3611649).
-* [SIGKDD25] [TEMPER: Capturing Consistent and Fluctuating TEMPoral User Behaviour for EtheReum Phishing Scam Detection]().
-* [SIGKDD24] [BitLINK: Temporal Linkage of Address Clusters in Bitcoin Blockchain]().
-* [SIGKDD23] [Demystifying Fraudulent Transactions and Illicit Nodes in the Bitcoin Network for Financial Forensics](https://dl.acm.org/doi/pdf/10.1145/3580305.3599351).
+* [ACM DLT] [Chaos Engineering of Ethereum Blockchain Clients](https://doi.org/10.1145/3611649).
+* [SIGKDD25] [TEMPER: Capturing Consistent and Fluctuating TEMPoral User Behaviour for EtheReum Phishing Scam Detection](https://doi.org/10.1145/3690624.3709399).
+* [SIGKDD24] [BitLINK: Temporal Linkage of Address Clusters in Bitcoin Blockchain](https://doi.org/10.1145/3637528.3672037).
+* [SIGKDD23] [Demystifying Fraudulent Transactions and Illicit Nodes in the Bitcoin Network for Financial Forensics](https://doi.org/10.1145/3580305.3599803).
 * [SIGKDD23] [Diga: Guided Diffusion Model for Graph Recovery in Anti-Money Laundering](https://dl.acm.org/doi/pdf/10.1145/3580305.3599806).
 * [ICDE24] [MuFuzz: Sequence-Aware Mutation and Seed Mask Guidance for Blockchain Smart Contract Fuzzing](https://arxiv.org/pdf/2312.04512).
-* [ICDE23] [Scaling Blockchain Consensus via a Robust Shared Mempool]().
-* [SC23] [FISCO-BCOS: An Enterprise-grade Permissioned Blockchain System with High-performance]().
-* [JSAC22] [Detecting Arbitrage on Ethereum Through Feature Fusion and Positive-Unlabeled Learning]().
-* [TPDS24] [MoltDB: Accelerating Blockchain via Ancient State Segregation]().
-* [TPDS24] [PaVM: A Parallel Virtual Machine for Smart Contract Execution and Validation]().
-* [TPDS22] [Securing Deployed Smart Contracts and DeFi With Distributed TEE Cluster]().
-* [TPDS] [SmartVM: A Smart Contract Virtual Machine for Fast On-Chain DNN Computations]().
-* [CHI25] [Of Secrets and Seedphrases: Conceptual Misunderstandings and Security Challenges for Seed Phrase Management among Cryptocurrency Users]().
-* [CHI24] [Don't put all your eggs in one basket": How Cryptocurrency Users Choose and Secure Their Wallets](https://www.sauvikdas.com/uploads/paper/pdf/52/pdf.pdf).
+* [ICDE23] [Scaling Blockchain Consensus via a Robust Shared Mempool](https://arxiv.org/pdf/2203.05158).
+* [SC23] [FISCO-BCOS: An Enterprise-grade Permissioned Blockchain System with High-performance](https://doi.org/10.1145/3581784.3607053).
+* [JSAC22] [Detecting Arbitrage on Ethereum Through Feature Fusion and Positive-Unlabeled Learning](https://doi.org/10.1109/jsac.2022.3213335).
+* [TPDS24] [MoltDB: Accelerating Blockchain via Ancient State Segregation](https://doi.org/10.1109/tpds.2024.3467927).
+* [TPDS24] [PaVM: A Parallel Virtual Machine for Smart Contract Execution and Validation](https://doi.org/10.1109/tpds.2023.3334208).
+* [TPDS22] [Securing Deployed Smart Contracts and DeFi With Distributed TEE Cluster](https://doi.org/10.1109/tpds.2022.3232548).
+* [TPDS22] [SmartVM: A Smart Contract Virtual Machine for Fast On-Chain DNN Computations](https://doi.org/10.1109/tpds.2022.3177405).
+* [CHI25] [Of Secrets and Seedphrases: Conceptual Misunderstandings and Security Challenges for Seed Phrase Management among Cryptocurrency Users](https://doi.org/10.1145/3706598.3713209).
+* [CHI24] ["Don't put all your eggs in one basket": How Cryptocurrency Users Choose and Secure Their Wallets](https://www.sauvikdas.com/uploads/paper/pdf/52/pdf.pdf).
 * [CHI23] [Code Will Tell: Visual Identification of Ponzi Schemes on Ethereum](https://dl.acm.org/doi/pdf/10.1145/3544549.3585861).
 * [CHI22] [Impact and User Perception of Sandwich Attacks in the DeFi Ecosystem](https://dl.acm.org/doi/pdf/10.1145/3491102.3517585).
 * [CHI21] [Effect of the Gas Price Surges on User Activity in the DAOs of the Ethereum Blockchain](https://dl.acm.org/doi/pdf/10.1145/3411763.3451755).
 * [POMACS2021] [Trade or Trick? Detecting and Characterizing Scam Tokens on Uniswap Decentralized Exchange](https://arxiv.org/pdf/2109.00229.pdf).
-* [HPCA20] [BBS: Micro-Architecture Benchmarking Blockchain Systems through Machine Learning and Fuzzy Set]().
+* [HPCA20] [BBS: Micro-Architecture Benchmarking Blockchain Systems through Machine Learning and Fuzzy Set](https://doi.org/10.1109/hpca47549.2020.00041).
 * [VLDB24] [A Comprehensive Outlook for Analyzing and Enhancing the Performance of Blockchain Platforms]().
 * [VLDB24] [Practical Declarative Smart Contracts Optimization]().
-* [VLDB24] [CMixing: An Efficient Coin Mixing Platform to Enhance Anonymity in Cryptocurrency Transactions]().
-* [VLDB24] [FlexChain: An Elastic Disaggregated Blockchain]().
-* [VLDB24] [L2chain: Towards High-performance, Confidential and Secure Layer-2 Blockchain Solution for Decentralized Applications]().
-* [VLDB24] [Spectrum: Speedy and Strictly-Deterministic Smart Contract Transactions for Blockchain Ledgers]().
-* [VLDB23] [ChainDash: An Ad-Hoc Blockchain Data Analytics System](https://dl.acm.org/doi/pdf/10.1145/3491102.3517585).
+* [VLDB24] [CMixing: An Efficient Coin Mixing Platform to Enhance Anonymity in Cryptocurrency Transactions](https://www.vldb.org/pvldb/vol17/p4405-ni.pdf).
+* [VLDB23] [FlexChain: an elastic disaggregated blockchain](https://www.vldb.org/pvldb/vol16/p23-wu.pdf).
+* [VLDB23] [L2chain: Towards High-performance, Confidential and Secure Layer-2 Blockchain Solution for Decentralized Applications](https://www.vldb.org/pvldb/vol16/p986-chen.pdf).
+* [VLDB24] [Spectrum: Speedy and Strictly-Deterministic Smart Contract Transactions for Blockchain Ledgers](https://www.vldb.org/pvldb/vol17/p2541-zhang.pdf).
+* [VLDB23] [ChainDash: An Ad-Hoc Blockchain Data Analytics System](https://www.vldb.org/pvldb/vol16/p4022-zhang.pdf).
 * [VLDB23] [Auto-Tuning with Reinforcement Learning for Permissioned Blockchain Systems](https://www.vldb.org/pvldb/vol16/p1000-li.pdf).
 * [VLDB22] [Hybrid Blockchain Database Systems: Design and Performance](https://dl.acm.org/doi/pdf/10.14778/3510397.3510406).
-* [AsiaCCS25] [AWOSE: Probabilistic State Model for Consensus Algorithms’ Fuzzing Frameworks]().
+* [AsiaCCS25] [AWOSE: Probabilistic State Model for Consensus Algorithms’ Fuzzing Frameworks](https://doi.org/10.1145/3708821.3733876).
 * [AsiaCCS25] [Mining Attack with Zero Knowledge in the Blockchain]().
 * [AsiaCCS25] [FIRST: FrontrunnIng Resistant Smart ConTracts](https://arxiv.org/html/2204.00955v3).
 * [AsiaCCS22] [Eliminating Sandwich Attacks with the Help of Game Theory](https://dl.acm.org/doi/pdf/10.1145/3488932.3517390).
-* [TC21] [Precise Dynamic Symbolic Execution for Nonuniform Data Access in Smart Contracts](https://rucsesec.github.io/papers/TC2021b.pdf).
 * [sigmod23] [When Private Blockchain Meets Deterministic Database](https://arxiv.org/pdf/2211.15163).
-* [sigmod23] [ChainKV: A Semantics-Aware Key-Value Store for Ethereum System]().
-* [sigmod23] [LETUS: A Log-Structured Efficient Trusted Universal BlockChain Storage]().
-* [sigmod21] [Why Do My Blockchain Transactions Fail? A Study of Hyperledger Fabric]().
+* [sigmod23] [ChainKV: A Semantics-Aware Key-Value Store for Ethereum System](https://doi.org/10.1145/3626713).
+* [SIGMOD24 Companion] [LETUS: A Log-Structured Efficient Trusted Universal BlockChain Storage](https://doi.org/10.1145/3626246.3653390).
+* [sigmod21] [Why Do My Blockchain Transactions Fail? A Study of Hyperledger Fabric](https://doi.org/10.1145/3448016.3452823).
 * [ICPC] [A multi-modal transformer-based code summarization approach for smart contracts](https://arxiv.org/pdf/2103.07164).
-* [ICPC22] [An Empirical Investigation on the Trade-off between Smart Contract Readability and Gas Consumption]().
-* [ICPC22] [Peculiar: Smart Contract Vulnerability Detection Based on Crucial Data Flow Graph and Pre-training Techniques]().
-* [ICPC20] [Inheritance software metrics on smart contracts](). 
+* [ICPC22] [An empirical investigation on the trade-off between smart contract readability and gas consumption](https://doi.org/10.1145/3524610.3529157).
+* [ISSRE21] [Peculiar: Smart Contract Vulnerability Detection Based on Crucial Data Flow Graph and Pre-training Techniques](https://doi.org/10.1109/issre52982.2021.00047).
+* [ICPC20] [Inheritance software metrics on smart contracts](https://doi.org/10.1145/3387904.3389284).
 * [ICPC19] [Recommending Differentiated Code to Support Smart Contract Update](). 
-* [ICPC19] [Enabling clone detection for ethereum via smart contract birthmarks](). 
+* [ICPC19] [Enabling Clone Detection For Ethereum Via Smart Contract Birthmarks](https://doi.org/10.1109/icpc.2019.00024).
 * [WETSEB18] [SmartCheck: Static Analysis of Ethereum Smart Contracts](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8445052). 
 * [EDCC18] [Runtime Verification of Ethereum Smart Contracts](https://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=8530777).
 * [ICSCA18] [Formal Modeling and Verification of Smart Contracts](https://dl.acm.org/doi/pdf/10.1145/3185089.3185138).
-* [SRDS20] [Protect Your Smart Contract Against Unfair Payment]().
-* [SRDS20] [TZ4Fabric: Executing Smart Contracts with ARM TrustZone (Practical Experience Report)]().
-* [IJCAI20] [Smart Contract Vulnerability Detection Using Graph Neural Networks]().
+* [SRDS20] [Protect Your Smart Contract Against Unfair Payment](https://doi.org/10.1109/srds51746.2020.00014).
+* [SRDS20] [TZ4Fabric: Executing Smart Contracts with ARM TrustZone (Practical Experience Report)](https://doi.org/10.1109/srds51746.2020.00011).
+* [IJCAI20] [Smart Contract Vulnerability Detection using Graph Neural Network](https://www.ijcai.org/proceedings/2020/0454.pdf).
 * [ISSRE2019] [MPro: Combining Static and Symbolic Analysis for Scalable Testing of Smart Contract](https://arxiv.org/pdf/1911.00570.pdf).
-* [CPP2021] [Extracting Smart Contracts Tested and Verified in Coq]().
-* [SAC2022] [Model checking of vulnerabilities in smart contracts: a solidity-to-CPN approach]().
+* [CPP2021] [Extracting Smart Contracts Tested and Verified in Coq](https://doi.org/10.1145/3437992.3439934).
+* [SAC2022] [Model checking of vulnerabilities in smart contracts: a solidity-to-CPN approach](https://doi.org/10.1145/3477314.3507309).
 * [Eurosp23] [EF/CF: High Performance Smart Contract Fuzzing for Exploit Generation]().
 * [CSFW] [Kevm: A complete formal semantics of the ethereum virtual machine](http://www.t-news.cn/Floc2018/FLoC2018-pages/proceedings_paper_513.pdf).
 * [DAC20] [BPU: A blockchain processing unit for accelerated smart contract execution](https://www.ece.lsu.edu/lpeng/papers/DAC20.pdf).
