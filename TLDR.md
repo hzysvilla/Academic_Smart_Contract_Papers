@@ -1,6 +1,10 @@
-I will stop to share my summary here, please update my future summary on my LinkedIn posts page:[https://www.linkedin.com/in/zheyuan-he-7a1207338/recent-activity/all/](https://www.linkedin.com/in/zheyuan-he-7a1207338/recent-activity/all/). 
+# Reading Notes
 
------------
+Paper summaries by Zheyuan He. [Browse the paper catalog](README.md) · [Follow newer notes on LinkedIn](https://www.linkedin.com/in/zheyuan-he-7a1207338/recent-activity/all/)
+
+**Jump to notes from** [2025](#25_2_25) · [2024](#24_12_31) · [2023](#23_12_6)
+
+---
 
 # 25_2_25
 
